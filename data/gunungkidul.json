@@ -1,0 +1,752 @@
+[
+  {
+    "name": "Pantai Baron",
+    "lat": -8.128483,
+    "lng": 110.548787,
+    "url": "https://stream.gunungkidulkab.go.id:8888/630843dd-4488-4360-8f86-b23f3e67980d/index.m3u8"
+  },
+  {
+    "name": "Pantai Kukup",
+    "lat": -8.133417,
+    "lng": 110.554644,
+    "url": "https://stream.gunungkidulkab.go.id:8888/53fa897a-dc59-435b-841b-ce544d559a20/index.m3u8"
+  },
+  {
+    "name": "Simpang 3 Siyono",
+    "lat": -7.950946,
+    "lng": 110.58684,
+    "url": "https://stream.gunungkidulkab.go.id:8888/779effc1-f8a0-4287-b079-27e1d635ef97/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Getas",
+    "lat": -7.930243,
+    "lng": 110.505066,
+    "url": "https://stream.gunungkidulkab.go.id:8888/097ef287-a064-4730-8b65-0fdfad75f327/index.m3u8"
+  },
+  {
+    "name": "Pertigaan Bunder",
+    "lat": -7.87795,
+    "lng": 110.541608,
+    "url": "https://stream.gunungkidulkab.go.id:8888/cdb69448-349b-460e-ac6c-545199e93599/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Planjan Fix",
+    "lat": -8.093654,
+    "lng": 110.553731,
+    "url": "https://stream.gunungkidulkab.go.id:8888/5858ca16-f730-49d1-a494-9d20a82b9b55/index.m3u8"
+  },
+  {
+    "name": "SMP 1 Playen",
+    "lat": -7.944795,
+    "lng": 110.552653,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c43d6c28-d03d-4aab-a589-7410b655908d/index.m3u8"
+  },
+  {
+    "name": "SD Karangrejek 2",
+    "lat": -7.979949,
+    "lng": 110.597637,
+    "url": "https://stream.gunungkidulkab.go.id:8888/97561df3-c774-495a-b4d6-e5654108ac43/index.m3u8"
+  },
+  {
+    "name": "Perempatan Patuk",
+    "lat": -7.847958,
+    "lng": 110.481565,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d237c46b-f15b-490c-869c-b5375df3a020/index.m3u8"
+  },
+  {
+    "name": "SMP 3 Wonosari",
+    "lat": -8.013457,
+    "lng": 110.587541,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f156c1d9-9381-45f5-a20f-cd323fb3a639/index.m3u8"
+  },
+  {
+    "name": "Ngingrong Mulo",
+    "lat": -8.028129,
+    "lng": 110.591576,
+    "url": "https://stream.gunungkidulkab.go.id:8888/bbc05db8-09ae-44d1-a049-3d22bd18962b/index.m3u8"
+  },
+  {
+    "name": "Pertigaan Pasar Playen",
+    "lat": -7.943894,
+    "lng": 110.550008,
+    "url": "https://stream.gunungkidulkab.go.id:8888/3cdd4d3d-123f-4fdd-9600-5afce882d8e5/index.m3u8"
+  },
+  {
+    "name": "Alun-alun Wonosari Fix",
+    "lat": -7.965799,
+    "lng": 110.600407,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c066fe94-69d3-487b-990a-f0bdb24fa9e9/index.m3u8"
+  },
+  {
+    "name": "Bunderan Siyono Fix",
+    "lat": -7.950376,
+    "lng": 110.585913,
+    "url": "https://stream.gunungkidulkab.go.id:8888/447f180a-3aa6-41af-a905-4f5567b84f1b/index.m3u8"
+  },
+  {
+    "name": "Tugu Selamat Datang Patuk Fix",
+    "lat": -7.848115,
+    "lng": 110.480008,
+    "url": "https://stream.gunungkidulkab.go.id:8888/472ac01d-84a3-40bd-b8a4-d7de2262f65b/index.m3u8"
+  },
+  {
+    "name": "Puskesmas Ngawen II",
+    "lat": -7.806599,
+    "lng": 110.686101,
+    "url": "https://stream.gunungkidulkab.go.id:8888/8193c0b3-0d34-43a1-9185-a534f6ffa303/index.m3u8"
+  },
+  {
+    "name": "Embung Batara Sriten",
+    "lat": -7.831575,
+    "lng": 110.632418,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f15832eb-7d45-4800-b740-ade96dc7d94e/index.m3u8"
+  },
+  {
+    "name": "SD Baran 2",
+    "lat": -8.08261,
+    "lng": 110.776861,
+    "url": "https://stream.gunungkidulkab.go.id:8888/18dd12e5-6f91-4ba9-8bec-3f25ddd5f68d/index.m3u8"
+  },
+  {
+    "name": "Bunderan PLN",
+    "lat": -7.964429,
+    "lng": 110.602087,
+    "url": "https://stream.gunungkidulkab.go.id:8888/ef7bc11d-8e05-4414-8e25-edeb78929cf0/index.m3u8"
+  },
+  {
+    "name": "Puskesmas Gedangsari II",
+    "lat": -7.8072,
+    "lng": 110.590063,
+    "url": "https://stream.gunungkidulkab.go.id:8888/7796317a-7669-4f52-b560-e1706a1825c9/index.m3u8"
+  },
+  {
+    "name": "Kelurahan Rejosari",
+    "lat": -7.859739,
+    "lng": 110.77636,
+    "url": "https://stream.gunungkidulkab.go.id:8888/a8b41e1f-51ae-4f3c-b61f-3d3485714fee/index.m3u8"
+  },
+  {
+    "name": "Puskeswan Putat",
+    "lat": -7.867892,
+    "lng": 110.517919,
+    "url": "https://stream.gunungkidulkab.go.id:8888/cec79cf1-852c-412a-b206-906b5daddbcc/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Sambirejo",
+    "lat": -7.813637,
+    "lng": 110.721204,
+    "url": "https://stream.gunungkidulkab.go.id:8888/a4bed595-2ed8-46f5-a802-fc450bdf67e9/index.m3u8"
+  },
+  {
+    "name": "SD Logantung 2 Semin",
+    "lat": -7.838408,
+    "lng": 110.747201,
+    "url": "https://stream.gunungkidulkab.go.id:8888/17d519d4-ba98-446e-bfe7-369372ac834b/index.m3u8"
+  },
+  {
+    "name": "BPP Playen",
+    "lat": -7.922034,
+    "lng": 110.560928,
+    "url": "https://stream.gunungkidulkab.go.id:8888/40c44e72-0ef8-42b5-9410-8c88ad2d062d/index.m3u8"
+  },
+  {
+    "name": "SD Trowono 1",
+    "lat": -8.045928,
+    "lng": 110.520691,
+    "url": "https://stream.gunungkidulkab.go.id:8888/076df88c-ce65-47f4-8d4e-4872c430eee8/index.m3u8"
+  },
+  {
+    "name": "Terminal Semin",
+    "lat": -7.8675,
+    "lng": 110.732972,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f4e65d43-ff9a-4603-b035-b2bb778fc9d1/index.m3u8"
+  },
+  {
+    "name": "SD Pucung",
+    "lat": -8.066446,
+    "lng": 110.542255,
+    "url": "https://stream.gunungkidulkab.go.id:8888/407a2a57-0202-4303-8314-114e635549c2/index.m3u8"
+  },
+  {
+    "name": "Pertigaan Kemadang",
+    "lat": -8.100411,
+    "lng": 110.562565,
+    "url": "https://stream.gunungkidulkab.go.id:8888/72f5464f-8741-4449-9727-c75db9a1169f/index.m3u8"
+  },
+  {
+    "name": "SMP 1 Tanjungsari",
+    "lat": -8.112045,
+    "lng": 110.561746,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d15446f5-d59f-47f0-b6d6-5828c28dfc6b/index.m3u8"
+  },
+  {
+    "name": "Pancuran FIX",
+    "lat": -7.970593,
+    "lng": 110.590224,
+    "url": "https://stream.gunungkidulkab.go.id:8888/e875884e-745b-4870-a9d6-bc8783dd43a5/index.m3u8"
+  },
+  {
+    "name": "Puskesmas Patuk II",
+    "lat": -7.837004,
+    "lng": 110.535113,
+    "url": "https://stream.gunungkidulkab.go.id:8888/565f31f5-ca89-4db2-937b-dd33f9fb5102/index.m3u8"
+  },
+  {
+    "name": "Simpang 3 Siyono Videotron",
+    "lat": -7.950946,
+    "lng": 110.58684,
+    "url": "https://stream.gunungkidulkab.go.id:8888/186ad348-fa92-4011-a296-4dfeae227a13/index.m3u8"
+  },
+  {
+    "name": "Tugu Selamat Datang Patuk PTZ",
+    "lat": -7.848115,
+    "lng": 110.480008,
+    "url": "https://stream.gunungkidulkab.go.id:8888/58328653-bae9-4e69-82d0-b83d500040b1/index.m3u8"
+  },
+  {
+    "name": "Pasar Argosari",
+    "lat": -7.968019,
+    "lng": 110.602816,
+    "url": "https://stream.gunungkidulkab.go.id:8888/5b13c6d9-1295-4e5d-927a-ef546e433339/index.m3u8"
+  },
+  {
+    "name": "Bunderan Siyono High Mast 1",
+    "lat": -7.950546,
+    "lng": 110.586195,
+    "url": "https://stream.gunungkidulkab.go.id:8888/365d3972-8e24-4b8e-a9bd-2db5cbcbfee8/index.m3u8"
+  },
+  {
+    "name": "Pemda Gunungkidul",
+    "lat": -7.964574,
+    "lng": 110.601296,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d41813e2-fafb-42a4-a7b9-5e713c0e9606/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Nglipar Timur",
+    "lat": -7.880826,
+    "lng": 110.620215,
+    "url": "https://stream.gunungkidulkab.go.id:8888/5bb010f8-71fd-449c-99b2-294d35af77fd/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Nglipar Barat",
+    "lat": -7.880826,
+    "lng": 110.620215,
+    "url": "https://stream.gunungkidulkab.go.id:8888/31de9dc7-dfaa-4274-b353-49d350e5b8d8/index.m3u8"
+  },
+  {
+    "name": "Simpang 4 RSUD Fix",
+    "lat": -7.962476,
+    "lng": 110.602618,
+    "url": "https://stream.gunungkidulkab.go.id:8888/2b304ee7-49a4-4283-a64d-538de7fb6ad1/index.m3u8"
+  },
+  {
+    "name": "SD Trowono 3",
+    "lat": -8.052222,
+    "lng": 110.534791,
+    "url": "https://stream.gunungkidulkab.go.id:8888/0416e020-1e28-4066-aa3f-5083cdb4cdc2/index.m3u8"
+  },
+  {
+    "name": "Simpang 3 Amigo",
+    "lat": -7.969943,
+    "lng": 110.604802,
+    "url": "https://stream.gunungkidulkab.go.id:8888/bf8e74bf-ab2e-4eda-8a59-f06a31f028e5/index.m3u8"
+  },
+  {
+    "name": "S4 Tegalsari Barat",
+    "lat": -7.976125,
+    "lng": 110.600016,
+    "url": "https://stream.gunungkidulkab.go.id:8888/be5bc47a-f583-4873-9e51-4a9b49ad5cf6/index.m3u8"
+  },
+  {
+    "name": "S4 Tegalsari Timur",
+    "lat": -7.976125,
+    "lng": 110.600016,
+    "url": "https://stream.gunungkidulkab.go.id:8888/438a6f5a-3713-40bb-ab87-29ad9f88a9fc/index.m3u8"
+  },
+  {
+    "name": "S4 Baleharjo Barat",
+    "lat": -7.979137,
+    "lng": 110.614328,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f6878b5b-8100-449d-b4b5-ca48601a6256/index.m3u8"
+  },
+  {
+    "name": "S4 Baleharjo Timur",
+    "lat": -7.979137,
+    "lng": 110.614328,
+    "url": "https://stream.gunungkidulkab.go.id:8888/b7c060ba-33c8-4609-8713-4f6e5ff35ba8/index.m3u8"
+  },
+  {
+    "name": "S3 Ngawen Utara",
+    "lat": -7.837965,
+    "lng": 110.701492,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c410af7a-2790-4b8a-be66-d57e6a656e3c/index.m3u8"
+  },
+  {
+    "name": "S3 Ngawen Timur",
+    "lat": -7.837965,
+    "lng": 110.701492,
+    "url": "https://stream.gunungkidulkab.go.id:8888/336476f5-2964-4c45-82d2-061b7fe984aa/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Semin Utara",
+    "lat": -7.868806,
+    "lng": 110.732488,
+    "url": "https://stream.gunungkidulkab.go.id:8888/25a25318-0831-41ca-a84e-cb725af7a912/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Semin Selatan",
+    "lat": -7.868806,
+    "lng": 110.732488,
+    "url": "https://stream.gunungkidulkab.go.id:8888/b788631e-790a-4034-a021-d70223e93e56/index.m3u8"
+  },
+  {
+    "name": "S4 Karangmojo Barat",
+    "lat": -7.953077,
+    "lng": 110.679435,
+    "url": "https://stream.gunungkidulkab.go.id:8888/1a72b20b-83a2-44e3-b2cb-34754ec25d7d/index.m3u8"
+  },
+  {
+    "name": "S4 Karangmojo Utara",
+    "lat": -7.953077,
+    "lng": 110.679435,
+    "url": "https://stream.gunungkidulkab.go.id:8888/80040ab9-0b70-4d40-991d-33e3850d4115/index.m3u8"
+  },
+  {
+    "name": "S4 Selang Barat",
+    "lat": -7.963182,
+    "lng": 110.618221,
+    "url": "https://stream.gunungkidulkab.go.id:8888/6e214a3b-bc51-47c2-be71-3079b4155595/index.m3u8"
+  },
+  {
+    "name": "S4 Selang Timur",
+    "lat": -7.963182,
+    "lng": 110.618221,
+    "url": "https://stream.gunungkidulkab.go.id:8888/35d50759-f2c6-4f2b-a11e-7a94a6bcaa7c/index.m3u8"
+  },
+  {
+    "name": "BPP Semanu Barat",
+    "lat": -7.988206,
+    "lng": 110.630527,
+    "url": "https://stream.gunungkidulkab.go.id:8888/27c0b2c4-a1bf-4ed9-95ca-9d88f046c754/index.m3u8"
+  },
+  {
+    "name": "BPP Semanu Timur",
+    "lat": -7.988206,
+    "lng": 110.630527,
+    "url": "https://stream.gunungkidulkab.go.id:8888/bc790186-e5cc-4552-80e2-b715305ee997/index.m3u8"
+  },
+  {
+    "name": "S4 Ngalang Timur",
+    "lat": -7.883505,
+    "lng": 110.579678,
+    "url": "https://stream.gunungkidulkab.go.id:8888/6d0d6159-4ddc-4ef6-a430-ee4ac9731e83/index.m3u8"
+  },
+  {
+    "name": "S4 Ngalang Barat",
+    "lat": -7.883505,
+    "lng": 110.579678,
+    "url": "https://stream.gunungkidulkab.go.id:8888/ae3ead60-bed5-4f71-8613-bd4161d51aaf/index.m3u8"
+  },
+  {
+    "name": "S4 Munggi Barat",
+    "lat": -8.000559,
+    "lng": 110.656966,
+    "url": "https://stream.gunungkidulkab.go.id:8888/95e43424-6406-45d5-9ea8-6c137e40e9fa/index.m3u8"
+  },
+  {
+    "name": "S4 Munggi Timur",
+    "lat": -8.000559,
+    "lng": 110.656966,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d1f423b6-2276-4dcf-ae65-f966a870a9e4/index.m3u8"
+  },
+  {
+    "name": "Pantai Wediombo",
+    "lat": -8.188952,
+    "lng": 110.710493,
+    "url": "https://stream.gunungkidulkab.go.id:8888/3f008260-e48f-4dc2-bec4-93d7ec42dcb9/index.m3u8"
+  },
+  {
+    "name": "Lapangan Pemda Barat",
+    "lat": -7.964906,
+    "lng": 110.600321,
+    "url": "https://stream.gunungkidulkab.go.id:8888/618a774c-186e-4ab2-9d9c-e4f59d09ab66/index.m3u8"
+  },
+  {
+    "name": "Pantai Wediombo Jalan",
+    "lat": -8.1896,
+    "lng": 110.710951,
+    "url": "https://stream.gunungkidulkab.go.id:8888/bf8bcf05-6d72-4109-b965-148422128c93/index.m3u8"
+  },
+  {
+    "name": "Pantai Krakal",
+    "lat": -8.144937,
+    "lng": 110.599736,
+    "url": "https://stream.gunungkidulkab.go.id:8888/0c5c5b2f-da35-49ca-ad54-037ad5339915/index.m3u8"
+  },
+  {
+    "name": "S4 Budegan Barat",
+    "lat": -7.941471,
+    "lng": 110.60494,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d2bfd3f8-2969-47c1-a246-d5467a8e1efe/index.m3u8"
+  },
+  {
+    "name": "TPR Pulegundes 2",
+    "lat": -8.1413,
+    "lng": 110.60836,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c5bea4c6-a2e4-4c9d-b731-ea5a1b5bd39c/index.m3u8"
+  },
+  {
+    "name": "TPR Pulegundes 1",
+    "lat": -8.1413,
+    "lng": 110.608368,
+    "url": "https://stream.gunungkidulkab.go.id:8888/af4d2a14-e0b3-43f4-ade8-d73465ef2258/index.m3u8"
+  },
+  {
+    "name": "S4 Gading Selatan",
+    "lat": -7.914569,
+    "lng": 110.555792,
+    "url": "https://stream.gunungkidulkab.go.id:8888/1f8dbee5-c3d8-40a6-a377-6c8b547cb90a/index.m3u8"
+  },
+  {
+    "name": "S4 Gading PTZ",
+    "lat": -7.914401,
+    "lng": 110.555922,
+    "url": "https://stream.gunungkidulkab.go.id:8888/44fc679b-735d-44bc-a1f7-7db53ca30fac/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Rongkop Timur",
+    "lat": -8.083147,
+    "lng": 110.764,
+    "url": "https://stream.gunungkidulkab.go.id:8888/5bc413f9-0eae-4334-9b7b-e13bf155c8dd/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Rongkop Barat",
+    "lat": -8.083147,
+    "lng": 110.764,
+    "url": "https://stream.gunungkidulkab.go.id:8888/b344fc06-e8e9-40b2-ad80-d996918ec595/index.m3u8"
+  },
+  {
+    "name": "Bunderan Kodim 1",
+    "lat": -7.963873,
+    "lng": 110.606518,
+    "url": "https://stream.gunungkidulkab.go.id:8888/e91760d5-95b8-4907-a49d-f46885390291/index.m3u8"
+  },
+  {
+    "name": "Bunderan Kodim 2",
+    "lat": -7.963873,
+    "lng": 110.606518,
+    "url": "https://stream.gunungkidulkab.go.id:8888/33edb24d-088c-4f49-ac90-f90a73a995ab/index.m3u8"
+  },
+  {
+    "name": "Lapangan Kesatrian",
+    "lat": -7.963329,
+    "lng": 110.604527,
+    "url": "https://stream.gunungkidulkab.go.id:8888/1c2623b9-0382-4f33-b748-3941f4a96549/index.m3u8"
+  },
+  {
+    "name": "Pasar Wotgalih",
+    "lat": -7.858561,
+    "lng": 110.647259,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d7bca391-48f3-48d5-9744-ddf548c21ca4/index.m3u8"
+  },
+  {
+    "name": "S3 Petoyan 1",
+    "lat": -8.001071,
+    "lng": 110.381836,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d7c5ae4e-2c50-4fc3-a57d-84950313fe6f/index.m3u8"
+  },
+  {
+    "name": "S3 Petoyan 2",
+    "lat": -8.001071,
+    "lng": 110.381836,
+    "url": "https://stream.gunungkidulkab.go.id:8888/9d1b9282-2953-4ef5-9d56-5593dc910093/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Saptosari 1",
+    "lat": -8.046907,
+    "lng": 110.514336,
+    "url": "https://stream.gunungkidulkab.go.id:8888/3fb627dc-e19a-4bc7-9e79-687487c840db/index.m3u8"
+  },
+  {
+    "name": "Kapanewon Saptosari 2",
+    "lat": -8.046907,
+    "lng": 110.514336,
+    "url": "https://stream.gunungkidulkab.go.id:8888/41eefc1f-8388-47b2-9dc9-59d5e65b10d7/index.m3u8"
+  },
+  {
+    "name": "Taman Kota",
+    "lat": -7.963221,
+    "lng": 110.600193,
+    "url": "https://stream.gunungkidulkab.go.id:8888/93b13543-ed56-48dc-a6b2-b73c3fc8f29a/index.m3u8"
+  },
+  {
+    "name": "Alun-Alun Wonosari PTZ",
+    "lat": -7.965799,
+    "lng": 110.600407,
+    "url": "https://stream.gunungkidulkab.go.id:8888/cd59b3ca-9f14-4660-96a6-2e65442c52a2/index.m3u8"
+  },
+  {
+    "name": "Simpang 3 DPRD",
+    "lat": -7.966036,
+    "lng": 110.600797,
+    "url": "https://stream.gunungkidulkab.go.id:8888/a4c43c14-cd50-4621-8f85-94086283e461/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Jetis",
+    "lat": -8.03789,
+    "lng": 110.489129,
+    "url": "https://stream.gunungkidulkab.go.id:8888/6d5acbc9-33cf-4d3a-8671-a26933f1868d/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Jetis - PTZ",
+    "lat": -8.03789,
+    "lng": 110.489134,
+    "url": "https://stream.gunungkidulkab.go.id:8888/61947637-427d-48ad-a59e-916edc063354/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Planjan - PTZ",
+    "lat": -8.093654,
+    "lng": 110.553731,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d4ead1b7-f1ec-49be-8946-ee73987411d7/index.m3u8"
+  },
+  {
+    "name": "Pantai Sepanjang Fix",
+    "lat": -8.136724,
+    "lng": 110.566413,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f443272b-2eee-4df1-a2bc-14474a336e29/index.m3u8"
+  },
+  {
+    "name": "Pantai Sepanjang PTZ",
+    "lat": -8.136724,
+    "lng": 110.566413,
+    "url": "https://stream.gunungkidulkab.go.id:8888/194accd6-6fc8-4938-81c1-78206b1a0200/index.m3u8"
+  },
+  {
+    "name": "Parkiran Embung Nglanggeran",
+    "lat": -7.847036,
+    "lng": 110.544368,
+    "url": "https://stream.gunungkidulkab.go.id:8888/0386d0d8-c1a6-429a-9996-def5e2079644/index.m3u8"
+  },
+  {
+    "name": "Embung Nglanggeran PTZ",
+    "lat": -7.847036,
+    "lng": 110.544368,
+    "url": "https://stream.gunungkidulkab.go.id:8888/1bea2c47-343d-408e-adf5-ad5eaf6faeec/index.m3u8"
+  },
+  {
+    "name": "Simpang 4 RSUD PTZ",
+    "lat": -7.962481,
+    "lng": 110.602629,
+    "url": "https://stream.gunungkidulkab.go.id:8888/00817fc1-25e9-469f-a5c5-c371bdd55f07/index.m3u8"
+  },
+  {
+    "name": "Bunderan Siyono PTZ",
+    "lat": -7.950376,
+    "lng": 110.585913,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c02bf2b6-834c-4c9b-9be6-f2980d859bb8/index.m3u8"
+  },
+  {
+    "name": "Pantai Kukup PTZ",
+    "lat": -8.133417,
+    "lng": 110.554644,
+    "url": "https://stream.gunungkidulkab.go.id:8888/dfdcfa82-c168-4265-abc8-f786bb7f0313/index.m3u8"
+  },
+  {
+    "name": "Pertigaan Pasar Playen PTZ",
+    "lat": -7.943894,
+    "lng": 110.550008,
+    "url": "https://stream.gunungkidulkab.go.id:8888/14d99ef0-eb77-4450-9fc9-eb7545a9ac16/index.m3u8"
+  },
+  {
+    "name": "Simpang 4 Pancuran PTZ",
+    "lat": -7.97058,
+    "lng": 110.590209,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d0e1549c-170b-499e-8dee-4ec2fef57f4d/index.m3u8"
+  },
+  {
+    "name": "Bunderan PLN PTZ",
+    "lat": -7.964429,
+    "lng": 110.602087,
+    "url": "https://stream.gunungkidulkab.go.id:8888/de774241-aaec-4937-a43a-ab59b7525dd0/index.m3u8"
+  },
+  {
+    "name": "SMP 2 Patuk Barat",
+    "lat": -7.870282,
+    "lng": 110.523425,
+    "url": "https://stream.gunungkidulkab.go.id:8888/32588258-06cb-4628-987e-1f0748e6604e/index.m3u8"
+  },
+  {
+    "name": "SMP 2 Patuk Timur",
+    "lat": -7.8706,
+    "lng": 110.5237,
+    "url": "https://stream.gunungkidulkab.go.id:8888/e903344a-4303-4dbb-954c-1ba2eac82c10/index.m3u8"
+  },
+  {
+    "name": "Simpang 4 Gading",
+    "lat": -7.914201,
+    "lng": 110.55582,
+    "url": "https://stream.gunungkidulkab.go.id:8888/e08a568b-111c-43ce-88bc-503f4a3cc348/index.m3u8"
+  },
+  {
+    "name": "Pantai Drini",
+    "lat": -8.137995,
+    "lng": 110.577225,
+    "url": "https://stream.gunungkidulkab.go.id:8888/10aee277-d00f-45ee-b72d-c3c4962bc269/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Nglanggeran 1",
+    "lat": -7.857336,
+    "lng": 110.514437,
+    "url": "https://stream.gunungkidulkab.go.id:8888/dab5e1b1-dc22-4162-8523-ada6a19585d9/index.m3u8"
+  },
+  {
+    "name": "Kalurahan Nglanggeran 2",
+    "lat": -7.857336,
+    "lng": 110.514437,
+    "url": "https://stream.gunungkidulkab.go.id:8888/a6091cbe-fbfc-401b-994b-258ba03b0387/index.m3u8"
+  },
+  {
+    "name": "Pasar Besole",
+    "lat": -7.970407,
+    "lng": 110.604312,
+    "url": "https://stream.gunungkidulkab.go.id:8888/7b3d393b-a09c-4492-9515-b854050db981/index.m3u8"
+  },
+  {
+    "name": "Penghitungan Kendaraan",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/12b63a3e-3503-4b4d-b90b-93b79f6873c5/index.m3u8"
+  },
+  {
+    "name": "Bunderan Siyono High Mast 2",
+    "lat": -7.950546,
+    "lng": 110.586195,
+    "url": "https://stream.gunungkidulkab.go.id:8888/8fbde250-bac2-49a2-b785-d440e4859cca/index.m3u8"
+  },
+  {
+    "name": "Puskesmas Ponjong II",
+    "lat": -8.016488,
+    "lng": 110.735764,
+    "url": "https://stream.gunungkidulkab.go.id:8888/649e1ded-bde5-432f-ad7a-d7feaee48c77/index.m3u8"
+  },
+  {
+    "name": "S4 Gading Utara",
+    "lat": -7.914401,
+    "lng": 110.555922,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c03c79bd-0a28-4897-8649-a0e16996fb4f/index.m3u8"
+  },
+  {
+    "name": "S4 Budegan PTZ",
+    "lat": -7.941471,
+    "lng": 110.60494,
+    "url": "https://stream.gunungkidulkab.go.id:8888/7a84244c-1072-4427-b8df-6d1143107209/index.m3u8"
+  },
+  {
+    "name": "TPR Wediombo",
+    "lat": -8.15679,
+    "lng": 110.710387,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d0f947ce-b008-4e4d-be02-f544d5499a2b/index.m3u8"
+  },
+  {
+    "name": "TPR Banjarejo",
+    "lat": -8.128027,
+    "lng": 110.586242,
+    "url": "https://stream.gunungkidulkab.go.id:8888/51974942-310b-4938-830f-c382b32f836b/index.m3u8"
+  },
+  {
+    "name": "TPR Ngestirejo",
+    "lat": -8.091995,
+    "lng": 110.617393,
+    "url": "https://stream.gunungkidulkab.go.id:8888/2da92cc6-c308-42fe-b82a-e603b381d577/index.m3u8"
+  },
+  {
+    "name": "BPP Patuk Timur",
+    "lat": -7.869453,
+    "lng": 110.519157,
+    "url": "https://stream.gunungkidulkab.go.id:8888/9ccc52f0-df8c-46ff-ad42-b1c479ec729a/index.m3u8"
+  },
+  {
+    "name": "BPP Patuk Barat",
+    "lat": -7.869453,
+    "lng": 110.519157,
+    "url": "https://stream.gunungkidulkab.go.id:8888/7d486b17-c303-4e84-8727-f3e39c684297/index.m3u8"
+  },
+  {
+    "name": "TPR Baron Utama",
+    "lat": -8.123434,
+    "lng": 110.553862,
+    "url": "https://stream.gunungkidulkab.go.id:8888/e59e85aa-baaf-40e7-a53c-3993121cc30a/index.m3u8"
+  },
+  {
+    "name": "TPR Sepanjang",
+    "lat": -8.131938,
+    "lng": 110.571365,
+    "url": "https://stream.gunungkidulkab.go.id:8888/9f5bef2e-252c-42bf-a654-65f9818446ec/index.m3u8"
+  },
+  {
+    "name": "TPR Watugupit",
+    "lat": -8.022464,
+    "lng": 110.340172,
+    "url": "https://stream.gunungkidulkab.go.id:8888/77e49bcb-08fe-4f9e-808f-f97c9f235f74/index.m3u8"
+  },
+  {
+    "name": "TPR JJLS",
+    "lat": -8.123766,
+    "lng": 110.551338,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f030d0ec-2668-474a-b219-537618d56447/index.m3u8"
+  },
+  {
+    "name": "TPR Ngrenehan",
+    "lat": -8.105092,
+    "lng": 110.513495,
+    "url": "https://stream.gunungkidulkab.go.id:8888/ef457611-e5a1-4c09-a703-60e587011e50/index.m3u8"
+  },
+  {
+    "name": "TPR Gunung Api Purba",
+    "lat": -7.842746,
+    "lng": 110.537892,
+    "url": "https://stream.gunungkidulkab.go.id:8888/8a1ad017-eb39-414f-8ee9-a1e0352d50cf/index.m3u8"
+  },
+  {
+    "name": "TPR Embung Nglanggeran",
+    "lat": -7.846496,
+    "lng": 110.546541,
+    "url": "https://stream.gunungkidulkab.go.id:8888/512ec9e5-d3c9-49cb-a08b-235e6d83adf0/index.m3u8"
+  },
+  {
+    "name": "Pemantauan Area Barat Kabupaten Gunungkidul",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/7576689e-e8c9-4860-881f-ff6e470223b6/index.m3u8"
+  },
+  {
+    "name": "Pemantauan Area Kota Wonosari",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/e2dcef05-6985-48b4-a42b-eca39337ae3e/index.m3u8"
+  },
+  {
+    "name": "Pemantauan Area Pantai",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/9c6a288e-4859-470a-8108-7642374ce617/index.m3u8"
+  },
+  {
+    "name": "Pemantauan Area TPR Barat",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/3f26c2e6-c1c4-4f99-8394-93a581bb8245/index.m3u8"
+  },
+  {
+    "name": "Pemantauan Area TPR Timur",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/81ae2a59-4bc2-4232-bc91-602d839cfdda/index.m3u8"
+  },
+  {
+    "name": "Pantai Sadeng",
+    "lat": -8.189158,
+    "lng": 110.79924,
+    "url": "https://stream.gunungkidulkab.go.id:8888/276170fd-033a-4068-a3f2-e4409510e79d/index.m3u8"
+  }
+]
