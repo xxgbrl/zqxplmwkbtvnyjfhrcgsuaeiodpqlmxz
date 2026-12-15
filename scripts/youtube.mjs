@@ -1,10 +1,10 @@
 import fs from "node:fs";
 
 const channels = {
-  "DIY": ["@JITVPemdaDIY"],
+  "JITV Pemda DIY": ["@JITVPemdaDIY"],
   "Kota Yogyakarta": ["@CCTVPemkotYogyakarta"],
-  "Bantul": ["@cctvpemkabbantul", "@cctvpemkabbantul2", "@cctvpemkabbantul3"],
-  "Gunungkidul": ["@KominfoGunungkidul", "@TPRKominfoGunungkidul", "@WisataKominfoGunungkidul"],
+  "Kabupaten Bantul": ["@cctvpemkabbantul", "@cctvpemkabbantul2", "@cctvpemkabbantul3"],
+  "Kabupaten Gunungkidul": ["@KominfoGunungkidul", "@TPRKominfoGunungkidul", "@WisataKominfoGunungkidul"],
   "Gunung Merapi": ["@IndukFrekom86", "Janur"]
 };
 
