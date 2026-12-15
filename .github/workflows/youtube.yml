@@ -1,0 +1,19 @@
+name: update live youtube
+on:
+  schedule: [{ cron: "7,37 * * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/youtube.mjs
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
+      - run: |
+          git init -q out && cp youtube.json out/ && cd out
+          git checkout -qb data && git add youtube.json
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "[skip ci] update data"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data
