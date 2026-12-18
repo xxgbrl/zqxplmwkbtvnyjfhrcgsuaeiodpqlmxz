@@ -1,0 +1,642 @@
+[
+    {
+      "name": "SimpangPasebanUtara",
+      "alias_name": "Simpang Paseban (view Utara)",
+      "lat": -7.88844167,
+      "lng": 110.32780602,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPasebanUtara.stream.m3u8"
+    },
+    {
+      "name": "MakamKotagedeParkiran",
+      "alias_name": "Masjid Mataram Kotagede Parkiran",
+      "lat": -7.82973321,
+      "lng": 110.39888981,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamKotagedeParkiran.stream.m3u8"
+    },
+    {
+      "name": "MakamKotagedeMasjid",
+      "alias_name": "Masjid Mataram Kotagede",
+      "lat": -7.82954102,
+      "lng": 110.39830551,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamKotagedeMasjid.stream.m3u8"
+    },
+    {
+      "name": "PasarBantul",
+      "alias_name": "Pasar Bantul",
+      "lat": -7.884487,
+      "lng": 110.331191,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/PasarBantul.stream.m3u8"
+    },
+    {
+      "name": "MakamImogiriSapitUrang",
+      "alias_name": "Makam Imogiri - Sapit Urang",
+      "lat": -7.91845711,
+      "lng": 110.39597156,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamImogiriSapitUrang.stream.m3u8"
+    },
+    {
+      "name": "BunderanSrandakan",
+      "alias_name": "Bunderan Srandakan",
+      "lat": -7.93874128,
+      "lng": 110.24647864,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/BunderanSrandakan.stream.m3u8"
+    },
+    {
+      "name": "SimpangKorpriSelatan",
+      "alias_name": "Simpang Korpri view Selatan",
+      "lat": -7.8882148,
+      "lng": 110.32708467,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangKorpriSelatan.stream.m3u8"
+    },
+    {
+      "name": "PintuMasukStadionSultanAgung",
+      "alias_name": "Pintu Masuk Stadion Sultan Agung",
+      "lat": -7.87362559,
+      "lng": 110.37979617,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/PintuMasukStadionSultanAgung.stream.m3u8"
+    },
+    {
+      "name": "TimurStadionSultanAgungTimur",
+      "alias_name": "Timur Stadion Sultan Agung view Timur",
+      "lat": -7.87277332,
+      "lng": 110.38303072,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/TimurStadionSultanAgungTimur.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasebanSelatan",
+      "alias_name": "Simpang Paseban (view Selatan)",
+      "lat": -7.88850642,
+      "lng": 110.32776176,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPasebanSelatan.stream.m3u8"
+    },
+    {
+      "name": "SimpangKlodranUtara",
+      "alias_name": "Simpang Klodran (view Utara)",
+      "lat": -7.87949505,
+      "lng": 110.33327007,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangKlodranUtara.stream.m3u8"
+    },
+    {
+      "name": "SimpangKlodranSelatan",
+      "alias_name": "Simpang Klodran (view Selatan)",
+      "lat": -7.87973285,
+      "lng": 110.33327275,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangKlodranSelatan.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasebanBarat",
+      "alias_name": "Simpang Paseban (view Barat)",
+      "lat": -7.88837491,
+      "lng": 110.32767191,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPasebanBarat.stream.m3u8"
+    },
+    {
+      "name": "SimpangKlodranBarat",
+      "alias_name": "Simpang Klodran (view Barat)",
+      "lat": -7.87941929,
+      "lng": 110.33314395,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangKlodranBarat.stream.m3u8"
+    },
+    {
+      "name": "SimpangKorpriBarat",
+      "alias_name": "Simpang Korpri view Barat",
+      "lat": -7.88817694,
+      "lng": 110.32709875,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangKorpriBarat.stream.m3u8"
+    },
+    {
+      "name": "BendungKlegen",
+      "alias_name": "Bendung Klegen",
+      "lat": -7.953231,
+      "lng": 110.325589,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/BendungKlegen.stream.m3u8"
+    },
+    {
+      "name": "BendungMerdikaNiten",
+      "alias_name": "Bendung Merdika Niten",
+      "lat": -7.83923308,
+      "lng": 110.34836008,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/BendungMerdikaNiten.stream.m3u8"
+    },
+    {
+      "name": "TimurStadionSultanAgungBarat",
+      "alias_name": "Timur Stadion Sultan Agung view Barat",
+      "lat": -7.87283308,
+      "lng": 110.38275175,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/TimurStadionSultanAgungBarat.stream.m3u8"
+    },
+    {
+      "name": "SimpangJejeranSelatan",
+      "alias_name": "Simpang Jejeran (view Selatan)",
+      "lat": -7.86998976,
+      "lng": 110.39082101,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangJejeranSelatan.stream.m3u8"
+    },
+    {
+      "name": "RuangBermainRamahAnakMasjidAgung4",
+      "alias_name": "Ruang Bermain Ramah Anak Masjid Agung 4",
+      "lat": -7.88006071,
+      "lng": 110.33296684,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/RuangBermainRamahAnakMasjidAgung4.stream.m3u8"
+    },
+    {
+      "name": "SimpangGoseUtara",
+      "alias_name": "Simpang Gose (view Utara)",
+      "lat": -7.89083358,
+      "lng": 110.3257524,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangGoseUtara.stream.m3u8"
+    },
+    {
+      "name": "SimpangGoseTimur",
+      "alias_name": "Simpang Gose (view Timur)",
+      "lat": -7.89089069,
+      "lng": 110.32568866,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangGoseTimur.stream.m3u8"
+    },
+    {
+      "name": "RuangBermainRamahAnakMasjidAgung3",
+      "alias_name": "Ruang Bermain Ramah Anak Masjid Agung 3",
+      "lat": -7.88011384,
+      "lng": 110.3328904,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/RuangBermainRamahAnakMasjidAgung3.stream.m3u8"
+    },
+    {
+      "name": "RuangBermainRamahAnakMasjidAgung1",
+      "alias_name": "Ruang Bermain Ramah Anak Masjid Agung 1",
+      "lat": -7.87991856,
+      "lng": 110.33280658,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/RuangBermainRamahAnakMasjidAgung1.stream.m3u8"
+    },
+    {
+      "name": "RuangBermainRamahAnakMasjidAgung2",
+      "alias_name": "Ruang Bermain Ramah Anak Masjid Agung 2",
+      "lat": -7.88005539,
+      "lng": 110.33276702,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/RuangBermainRamahAnakMasjidAgung2.stream.m3u8"
+    },
+    {
+      "name": "SimpangGoseBarat",
+      "alias_name": "Simpang Gose (view Barat)",
+      "lat": -7.89090531,
+      "lng": 110.32562097,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangGoseBarat.stream.m3u8"
+    },
+    {
+      "name": "SimpangJejeranUtara",
+      "alias_name": "Simpang Jejeran (view Utara)",
+      "lat": -7.87017036,
+      "lng": 110.39086908,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangJejeranUtara.stream.m3u8"
+    },
+    {
+      "name": "TanjakanCinomati",
+      "alias_name": "Tanjakan Cinomati",
+      "lat": -7.88561609,
+      "lng": 110.44445011,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/TanjakanCinomati.stream.m3u8"
+    },
+    {
+      "name": "KalurahanJagalan",
+      "alias_name": "Kalurahan Jagalan",
+      "lat": -7.82761442,
+      "lng": 110.39543915,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/KalurahanJagalan.stream.m3u8"
+    },
+    {
+      "name": "MakamImogiriViewParkirSelatan",
+      "alias_name": "Makam Imogiri View Parkir Selatan",
+      "lat": -7.92252135,
+      "lng": 110.39221145,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamImogiriViewParkirSelatan.stream.m3u8"
+    },
+    {
+      "name": "LapanganPaseban",
+      "alias_name": "Lapangan Paseban",
+      "lat": -7.88817954,
+      "lng": 110.32723452,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/LapanganPaseban.stream.m3u8"
+    },
+    {
+      "name": "MakamImogiriTanggaTengah",
+      "alias_name": "Makam Imogiri Tangga Tengah",
+      "lat": -7.92045982,
+      "lng": 110.39566613,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamImogiriTanggaTengah.stream.m3u8"
+    },
+    {
+      "name": "MakamKotagedeSendang",
+      "alias_name": "Makam Kotagede Sendang",
+      "lat": -7.82983997,
+      "lng": 110.39791495,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamKotagedeSendang.stream.m3u8"
+    },
+    {
+      "name": "MakamKotagedeBangsalDudo",
+      "alias_name": "Makam Kotagede Bangsal Dudo",
+      "lat": -7.82985857,
+      "lng": 110.39827973,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamKotagedeBangsalDudo.stream.m3u8"
+    },
+    {
+      "name": "MakamImogiriMasjid",
+      "alias_name": "Makam Imogiri Masjid",
+      "lat": -7.92237391,
+      "lng": 110.3953322,
+      "group_name": "Dinas Kominfo Bantul",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/MakamImogiriMasjid.stream.m3u8"
+    },
+    {
+      "name": "ViewPandansari",
+      "alias_name": "Pantai Pandansari",
+      "lat": -7.9994579,
+      "lng": 110.25294654,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPandansari.stream.m3u8"
+    },
+    {
+      "name": "ViewParangtritis",
+      "alias_name": "Pantai Parangtritis",
+      "lat": -8.02517587,
+      "lng": 110.33322808,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewParangtritis.stream.m3u8"
+    },
+    {
+      "name": "ViewMangunan",
+      "alias_name": "Kebun Buah Mangunan",
+      "lat": -7.941025,
+      "lng": 110.424256,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewMangunan.stream.m3u8"
+    },
+    {
+      "name": "Pantai Depok 1",
+      "alias_name": "Pantai Depok (arah pantai)",
+      "lat": -8.01368877,
+      "lng": 110.2930165,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiDepok1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Depok 2",
+      "alias_name": "Pantai Depok (arah parkiran)",
+      "lat": -8.01333818,
+      "lng": 110.29349796,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiDepok2.stream.m3u8"
+    },
+    {
+      "name": "UKBAP Samas",
+      "alias_name": "UKBAP Samas",
+      "lat": -8.00434587,
+      "lng": 110.26809574,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewUKBAPSamas.stream.m3u8"
+    },
+    {
+      "name": "Pantai Baru 1",
+      "alias_name": "Pantai Baru (arah pantai) 1",
+      "lat": -7.98859183,
+      "lng": 110.22081033,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiBaru1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Baru 2",
+      "alias_name": "Pantai Baru  (arah pantai) 2",
+      "lat": -7.98864229,
+      "lng": 110.22094176,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiBaru2.stream.m3u8"
+    },
+    {
+      "name": "Pantai Baru 3",
+      "alias_name": "Pantai Baru 3 (arah patung)",
+      "lat": -7.98743971,
+      "lng": 110.2217719,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiBaru3.stream.m3u8"
+    },
+    {
+      "name": "Pantai Baru 4",
+      "alias_name": "Pantai Baru (arah SAR)",
+      "lat": -7.98860511,
+      "lng": 110.22122607,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiBaru4.stream.m3u8"
+    },
+    {
+      "name": "Pantai Tanggultirta 1",
+      "alias_name": "Pantai Tanggul Tirto (arah jalan)",
+      "lat": -7.9910025,
+      "lng": 110.22946495,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiTanggultirta1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Tanggultirta 2",
+      "alias_name": "Pantai Tanggul Tirto (arah pantai)",
+      "lat": -7.99128936,
+      "lng": 110.22954541,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiTanggultirta2.stream.m3u8"
+    },
+    {
+      "name": "Pantai Cangkring 1",
+      "alias_name": "Pantai Cangkring (arah parkiran)",
+      "lat": -7.99351804,
+      "lng": 110.2397859,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiCangkring1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Cangkring 2",
+      "alias_name": "Pantai Cangkring (arah pantai)",
+      "lat": -7.99488595,
+      "lng": 110.23937284,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiCangkring2.stream.m3u8"
+    },
+    {
+      "name": "Pantai Goa Cemara 1",
+      "alias_name": "Pantai Goa Cemara (arah pantai)",
+      "lat": -7.998754,
+      "lng": 110.24928509,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiGoaCemara1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Goa Cemara 2",
+      "alias_name": "Pantai Goa Cemara (arah jalan)",
+      "lat": -7.99757468,
+      "lng": 110.24907051,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiGoaCemara2.stream.m3u8"
+    },
+    {
+      "name": "Pantai Pandansari 1",
+      "alias_name": "Pantai Pandansari (samping plang parkir)",
+      "lat": -8.0006375,
+      "lng": 110.25368033,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiPandansari1.stream.m3u8"
+    },
+    {
+      "name": "Pantai Pandansari 2",
+      "alias_name": "Pantai Pandansari (arah pantai)",
+      "lat": -8.00060364,
+      "lng": 110.25359382,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiPandansari2.stream.m3u8"
+    },
+    {
+      "name": "Pantai Parangtritis (dari SAR)",
+      "alias_name": "Pantai Parangtritis (dari SAR)",
+      "lat": -8.02526984,
+      "lng": 110.33323009,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewPantaiParangtritis.stream.m3u8"
+    },
+    {
+      "name": "Srandakan",
+      "alias_name": "Simpang Srandakan",
+      "lat": -7.93064802,
+      "lng": 110.27279607,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Srandakan.stream.m3u8"
+    },
+    {
+      "name": "Druwo",
+      "alias_name": "Simpang Druwo",
+      "lat": -7.83537623,
+      "lng": 110.36562622,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Druwo.stream.m3u8"
+    },
+    {
+      "name": "Kasihan",
+      "alias_name": "Simpang Kasihan",
+      "lat": -7.8222195,
+      "lng": 110.32815868,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Kasihan.stream.m3u8"
+    },
+    {
+      "name": "Giwangan",
+      "alias_name": "Simpang Giwangan (arah pintu keluar terminal)",
+      "lat": -7.8364011,
+      "lng": 110.39149615,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Giwangan.stream.m3u8"
+    },
+    {
+      "name": "Dongkelan2",
+      "alias_name": "Simpang Dongkelan",
+      "lat": -7.82784643,
+      "lng": 110.35396414,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Dongkelan2.stream.m3u8"
+    },
+    {
+      "name": "DongkelanBarat",
+      "alias_name": "Simpang Dongkelan view Barat",
+      "lat": -7.82766458,
+      "lng": 110.35379848,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DongkelanBarat.stream.m3u8"
+    },
+    {
+      "name": "SrandakanTimur",
+      "alias_name": "Simpang Srandakan (arah timur)",
+      "lat": -7.93065665,
+      "lng": 110.27293957,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SrandakanTimur.stream.m3u8"
+    },
+    {
+      "name": "MaduKismo",
+      "alias_name": "Simpang MaduKismo",
+      "lat": -7.82665377,
+      "lng": 110.34541491,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/MaduKismo.stream.m3u8"
+    },
+    {
+      "name": "Giwangan1",
+      "alias_name": "Simpang Giwangan",
+      "lat": -7.8364011,
+      "lng": 110.39160344,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Giwangan1.stream.m3u8"
+    },
+    {
+      "name": "Piyungan",
+      "alias_name": "Simpang Piyungan",
+      "lat": -7.83816605,
+      "lng": 110.47609261,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Piyungan.stream.m3u8"
+    },
+    {
+      "name": "Sedayu",
+      "alias_name": "Simpang Sedayu",
+      "lat": -7.81428404,
+      "lng": 110.25681131,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Sedayu.stream.m3u8"
+    },
+    {
+      "name": "KotaGede",
+      "alias_name": "Simpang KotaGede (Ngipik)",
+      "lat": -7.82844317,
+      "lng": 110.40808721,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/KotaGede.stream.m3u8"
+    },
+    {
+      "name": "BlokOSelatan",
+      "alias_name": "Blok O (arah selatan)",
+      "lat": -7.79868442,
+      "lng": 110.40979743,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BlokOSelatan.stream.m3u8"
+    },
+    {
+      "name": "Piyungan_TC",
+      "alias_name": "Simpang Piyungan (Traffic Counting)",
+      "lat": -7.83815865,
+      "lng": 110.47604931,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Piyungan_TC.stream.m3u8"
+    },
+    {
+      "name": "Jejeran",
+      "alias_name": "Simpang Jejeran",
+      "lat": -7.87006861,
+      "lng": 110.39108563,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Jejeran.stream.m3u8"
+    },
+    {
+      "name": "Palbapang",
+      "alias_name": "Simpang Palbapang",
+      "lat": -7.90525511,
+      "lng": 110.32109749,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Palbapang.stream.m3u8"
+    },
+    {
+      "name": "BlokO",
+      "alias_name": "Blok O",
+      "lat": -7.79863328,
+      "lng": 110.40989899,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BlokO.stream.m3u8"
+    },
+    {
+      "name": "KidsFun",
+      "alias_name": "Kids Fun",
+      "lat": -7.82777148,
+      "lng": 110.44253457,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/KidsFun.stream.m3u8"
+    },
+    {
+      "name": "Wojo",
+      "alias_name": "Simpang Wojo",
+      "lat": -7.8364142,
+      "lng": 110.37429747,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Wojo.stream.m3u8"
+    },
+    {
+      "name": "SrandakanBarat",
+      "alias_name": "Simpang Srandakan (arah barat)",
+      "lat": -7.93083862,
+      "lng": 110.27264452,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SrandakanBarat.stream.m3u8"
+    },
+    {
+      "name": "Manding",
+      "alias_name": "Simpang Manding",
+      "lat": -7.89543873,
+      "lng": 110.35241822,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Manding.stream.m3u8"
+    },
+    {
+      "name": "Giwangan2",
+      "alias_name": "Giwangan2",
+      "lat": null,
+      "lng": null,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Giwangan2.stream.m3u8"
+    },
+    {
+      "name": "Pedes",
+      "alias_name": "Simpang Pedes",
+      "lat": -7.81221638,
+      "lng": 110.27107852,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pedes.stream.m3u8"
+    },
+    {
+      "name": "BlokOTimur",
+      "alias_name": "Blok O (arah timur)",
+      "lat": -7.79860699,
+      "lng": 110.41004517,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BlokOTimur.stream.m3u8"
+    },
+    {
+      "name": "Jujur",
+      "alias_name": "Simpang Jujur",
+      "lat": -7.80081879,
+      "lng": 110.34214747,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Jujur.stream.m3u8"
+    },
+    {
+      "name": "Ketandan2",
+      "alias_name": "Simpang Ketandan",
+      "lat": -7.81224492,
+      "lng": 110.4093495,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Ketandan2.stream.m3u8"
+    }
+  ]

@@ -1,0 +1,234 @@
+[
+    {
+      "name": "AirMancur",
+      "alias_name": "Air Mancur Alun-alun Wates",
+      "lat": -7.85908809,
+      "lng": 110.15765905,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/AirMancur.stream.m3u8"
+    },
+    {
+      "name": "AlunAlunUtara1",
+      "alias_name": "Alun-alun Wates sebelah Utara (tiang bendera)",
+      "lat": -7.85755824,
+      "lng": 110.15742235,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/AlunAlunUtara1.stream.m3u8"
+    },
+    {
+      "name": "HalamanPemda",
+      "alias_name": "Halaman Pemda Kulonprogo",
+      "lat": -7.85842111,
+      "lng": 110.15962377,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/HalamanPemda.stream.m3u8"
+    },
+    {
+      "name": "Karangnongko",
+      "alias_name": "Simpang Karangnongko (view timur )",
+      "lat": -7.86554419,
+      "lng": 110.15632197,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/Karangnongko.stream.m3u8"
+    },
+    {
+      "name": "LabKes",
+      "alias_name": "Pojok Barat Alun-alun Wates",
+      "lat": -7.85936504,
+      "lng": 110.15646214,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/LabKes.stream.m3u8"
+    },
+    {
+      "name": "LapanganBasket",
+      "alias_name": "Lapangan Basket Alun-alun Wates",
+      "lat": -7.8580631,
+      "lng": 110.15851135,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/LapanganBasket.stream.m3u8"
+    },
+    {
+      "name": "PojokTamanBermain",
+      "alias_name": "Pojok Taman Bermain Alun-alun Wates",
+      "lat": -7.85741642,
+      "lng": 110.15797958,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/PojokTamanBermain.stream.m3u8"
+    },
+    {
+      "name": "RBRA",
+      "alias_name": "Alun-alun Wates sebelah Barat (RBRA)",
+      "lat": -7.85858817,
+      "lng": 110.15674844,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/RBRA.stream.m3u8"
+    },
+    {
+      "name": "TamanPemda",
+      "alias_name": "Depan Pemkab Kulonprogo",
+      "lat": -7.85859581,
+      "lng": 110.15959762,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/TamanPemda.stream.m3u8"
+    },
+    {
+      "name": "Terminal",
+      "alias_name": "Simpang Terminal Wates",
+      "lat": -7.86468751,
+      "lng": 110.15170117,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/Terminal.stream.m3u8"
+    },
+    {
+      "name": "TetegKulon",
+      "alias_name": "Perlintasan KA (Barat)",
+      "lat": -7.85998677,
+      "lng": 110.15499365,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/TetegKulon.stream.m3u8"
+    },
+    {
+      "name": "TetegWetan",
+      "alias_name": "Perlintasan KA (Timur) JPO",
+      "lat": -7.85825971,
+      "lng": 110.16087306,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/TetegWetan.stream.m3u8"
+    },
+    {
+      "name": "PojokTamanBermain2",
+      "alias_name": "Pojok Taman Bermain 2  Alun-alun Wates",
+      "lat": -7.85780898,
+      "lng": 110.1582478,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/PojokTamanBermain2.stream.m3u8"
+    },
+    {
+      "name": "KarangnongkoSelatan",
+      "alias_name": "Simpang Karangnongko (view timur selatan)",
+      "lat": -7.86570361,
+      "lng": 110.15630791,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/KarangnongkoSelatan.stream.m3u8"
+    },
+    {
+      "name": "KarangnongkoBarat",
+      "alias_name": "Simpang Karangnongko (view barat)",
+      "lat": -7.86546581,
+      "lng": 110.15613223,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/KarangnongkoBarat.stream.m3u8"
+    },
+    {
+      "name": "KarangnongkoTengah",
+      "alias_name": "Simpang Karangnongko (view tengah)",
+      "lat": -7.86559733,
+      "lng": 110.15620733,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/KarangnongkoTengah.stream.m3u8"
+    },
+    {
+      "name": "Watulunyu",
+      "alias_name": "Simpang Watulunyu",
+      "lat": -7.85556908,
+      "lng": 110.16463739,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/Watulunyu.stream.m3u8"
+    },
+    {
+      "name": "Kodim",
+      "alias_name": "Simpang Kodim Kulon Progo",
+      "lat": -7.85721184,
+      "lng": 110.1579843,
+      "group_name": "Dinas Kominfo Kulon Progo",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kp/streams/Kodim.stream.m3u8"
+    },
+    {
+      "name": "Toyan",
+      "alias_name": "Simpang Toyan",
+      "lat": -7.89220293,
+      "lng": 110.12933761,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Toyan.stream.m3u8"
+    },
+    {
+      "name": "GlagahTimur",
+      "alias_name": "Glagah view Timur",
+      "lat": -7.88805466,
+      "lng": 110.09288623,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/GlagahTimur.stream.m3u8"
+    },
+    {
+      "name": "SiluwokTimur",
+      "alias_name": "Simpang Siluwok arah Timur",
+      "lat": -7.89025797,
+      "lng": 110.1090532,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SiluwokTimur.stream.m3u8"
+    },
+    {
+      "name": "DemenGlagah_TC",
+      "alias_name": "Simpang Demen Glagah (Traffic Counting)",
+      "lat": -7.88819357,
+      "lng": 110.09245906,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DemenGlagah_TC.stream.m3u8"
+    },
+    {
+      "name": "Glagah",
+      "alias_name": "Glagah",
+      "lat": null,
+      "lng": null,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Glagah.stream.m3u8"
+    },
+    {
+      "name": "GlagahBarat",
+      "alias_name": "Glagah view Barat",
+      "lat": -7.88802615,
+      "lng": 110.09243668,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/GlagahBarat.stream.m3u8"
+    },
+    {
+      "name": "Siluwok",
+      "alias_name": "Simpang Siluwok",
+      "lat": -7.89024997,
+      "lng": 110.10881184,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Siluwok.stream.m3u8"
+    },
+    {
+      "name": "DemenGlagah",
+      "alias_name": "Simpang Demen Glagah",
+      "lat": -7.8880664,
+      "lng": 110.09248793,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DemenGlagah.stream.m3u8"
+    },
+    {
+      "name": "Ngeplang",
+      "alias_name": "Simpang Ngeplang",
+      "lat": -7.82674201,
+      "lng": 110.22443165,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Ngeplang.stream.m3u8"
+    },
+    {
+      "name": "Brosot",
+      "alias_name": "Simpang Brosot",
+      "lat": -7.94035989,
+      "lng": 110.23407447,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Brosot.stream.m3u8"
+    },
+    {
+      "name": "TambakBarat",
+      "alias_name": "Simpang Tambak (arah Barat)",
+      "lat": -7.87066505,
+      "lng": 110.14189291,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/TambakBarat.stream.m3u8"
+    }
+]

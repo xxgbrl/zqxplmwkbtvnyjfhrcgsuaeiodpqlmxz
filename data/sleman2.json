@@ -1,0 +1,2274 @@
+[
+    {
+      "name": "FlyOver_JomborTimur",
+      "alias_name": "Fly Over Jombor (view Timur)",
+      "lat": -7.75038478,
+      "lng": 110.36560807,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/FlyOver_JomborTimur.stream.m3u8"
+    },
+    {
+      "name": "PosPolisi_Jombor",
+      "alias_name": "Pos Polisi Jombor",
+      "lat": -7.74865349,
+      "lng": 110.36188113,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PosPolisi_Jombor.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_DemakIjo1",
+      "alias_name": "Simpang Demak Ijo (view Barat-Utara)",
+      "lat": -7.7773476,
+      "lng": 110.33171028,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_DemakIjo1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_PasarGamping",
+      "alias_name": "Simpang Pasar Gamping (view Timur)",
+      "lat": -7.80069346,
+      "lng": 110.32403864,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_PasarGamping.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_UPN1",
+      "alias_name": "Simpang UPN view Timur",
+      "lat": -7.76181933,
+      "lng": 110.4117769,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_UPN1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Maguwo2",
+      "alias_name": "Simpang Maguwo view Barat",
+      "lat": -7.78339325,
+      "lng": 110.42980773,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Maguwo2.stream.m3u8"
+    },
+    {
+      "name": "Bundaran_UGM1",
+      "alias_name": "Bundaran UGM (view Utara-Timur)",
+      "lat": -7.77620274,
+      "lng": 110.37633295,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Bundaran_UGM1.stream.m3u8"
+    },
+    {
+      "name": "Proliman_Prambanan1",
+      "alias_name": "Proliman Prambanan (arah timur)",
+      "lat": -7.75737266,
+      "lng": 110.48014256,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Proliman_Prambanan1.stream.m3u8"
+    },
+    {
+      "name": "Proliman_Prambanan2",
+      "alias_name": "Proliman Prambanan (arah barat)",
+      "lat": -7.75700594,
+      "lng": 110.48069513,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Proliman_Prambanan2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Tempel1",
+      "alias_name": "Perempatan_Tempel1",
+      "lat": -7.6542747,
+      "lng": 110.32557586,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Tempel1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Tempel2",
+      "alias_name": "Perempatan_Tempel2",
+      "lat": -7.65399166,
+      "lng": 110.32549179,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Tempel2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Beran1",
+      "alias_name": "Simpang Beran view Barat",
+      "lat": -7.7115626,
+      "lng": 110.35724432,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Beran1.stream.m3u8"
+    },
+    {
+      "name": "FlyOver_JomborUtara",
+      "alias_name": "Fly Over Jombor (view Utara)",
+      "lat": -7.74559881,
+      "lng": 110.36254856,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/FlyOver_JomborUtara.stream.m3u8"
+    },
+    {
+      "name": "FlyOver_JomborBarat",
+      "alias_name": "Fly Over Jombor (view Barat)",
+      "lat": -7.74803114,
+      "lng": 110.35932021,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/FlyOver_JomborBarat.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_DemakIjo2",
+      "alias_name": "Simpang Demak Ijo (view Timur)",
+      "lat": -7.77730508,
+      "lng": 110.33184171,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_DemakIjo2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_DemakIjo3",
+      "alias_name": "Simpang Demak Ijo (view Selatan-Barat)",
+      "lat": -7.77726052,
+      "lng": 110.33175562,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_DemakIjo3.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Pelemgurih1",
+      "alias_name": "Simpang Pelemgurih view Selatan-Barat",
+      "lat": -7.79988822,
+      "lng": 110.33004329,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Pelemgurih1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Pelemgurih2",
+      "alias_name": "Simpang Pelemgurih view Timur",
+      "lat": -7.79976866,
+      "lng": 110.32993601,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Pelemgurih2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Pelemgurih3",
+      "alias_name": "Simpang Pelemgurih view Utara",
+      "lat": -7.79969167,
+      "lng": 110.32983072,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Pelemgurih3.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Bantulan1",
+      "alias_name": "Simpang Bantulan view Selatan",
+      "lat": -7.77467177,
+      "lng": 110.32183467,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Bantulan1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Bantulan2",
+      "alias_name": "Simpang Bantulan (arah timur)",
+      "lat": -7.77473138,
+      "lng": 110.32196873,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Bantulan2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Munggur1",
+      "alias_name": "Simpang Munggur view Utara",
+      "lat": -7.77392086,
+      "lng": 110.31814677,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Munggur2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Munggur2",
+      "alias_name": "Simpang Munggur",
+      "lat": -7.77394212,
+      "lng": 110.31805021,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Munggur1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Godean1",
+      "alias_name": "Simpang Pasar Godean view Selatan",
+      "lat": -7.76627762,
+      "lng": 110.28993026,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Godean1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Godean2",
+      "alias_name": "Simpang Pasar Godean",
+      "lat": -7.76625171,
+      "lng": 110.29005633,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Godean2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Monjali",
+      "alias_name": "Simpang Monjali view Selatan",
+      "lat": -7.75100545,
+      "lng": 110.37100687,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Monjali.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_UPN2",
+      "alias_name": "Simpang UPN view Barat-Utara",
+      "lat": -7.76171302,
+      "lng": 110.41192308,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_UPN2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Maguwo1",
+      "alias_name": "Simpang Maguwo view Utara",
+      "lat": -7.78330444,
+      "lng": 110.42973558,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Maguwo1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Maguwo3",
+      "alias_name": "Simpang Maguwo Timur",
+      "lat": -7.78346667,
+      "lng": 110.42990482,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Maguwo3.stream.m3u8"
+    },
+    {
+      "name": "Bundaran_UGM2",
+      "alias_name": "Bundaran UGM (view Barat)",
+      "lat": -7.77628176,
+      "lng": 110.37620962,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Bundaran_UGM2.stream.m3u8"
+    },
+    {
+      "name": "Bundaran_UGM3",
+      "alias_name": "Bundaran UGM (view Tengah)",
+      "lat": -7.77622197,
+      "lng": 110.37624851,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Bundaran_UGM3.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_UIN",
+      "alias_name": "Simpang UIN view Selatan",
+      "lat": -7.78312096,
+      "lng": 110.39511595,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_UIN.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Seyegan",
+      "alias_name": "Perempatan_Seyegan",
+      "lat": -7.72252944,
+      "lng": 110.30823872,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Seyegan.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan_Minggir",
+      "alias_name": "Simpang Kapanewon Minggir",
+      "lat": -7.72579016,
+      "lng": 110.23497172,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Pertigaan_Minggir.stream.m3u8"
+    },
+    {
+      "name": "AmbarukmoPlazaBarat",
+      "alias_name": "Depan Ambarukmo Plaza view Barat",
+      "lat": -7.78325587,
+      "lng": 110.40062081,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/AmbarukmoPlazaBarat.stream.m3u8"
+    },
+    {
+      "name": "AmbarukmoPlazaTimur",
+      "alias_name": "Depan Ambarukmo Plaza view Timur",
+      "lat": -7.78313434,
+      "lng": 110.40089443,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/AmbarukmoPlazaTimur.stream.m3u8"
+    },
+    {
+      "name": "PantauanMerapi_Bronggang",
+      "alias_name": "Pantauan Merapi - Bronggang",
+      "lat": -7.66058094,
+      "lng": 110.4644023,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PantauanMerapi_Bronggang.stream.m3u8"
+    },
+    {
+      "name": "PantauanMerapi_Cangkringan",
+      "alias_name": "Pantauan Merapi - Cangkringan",
+      "lat": -7.67494183,
+      "lng": 110.46269382,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PantauanMerapi_Cangkringan.stream.m3u8"
+    },
+    {
+      "name": "PantauanMerapi_Ngandong",
+      "alias_name": "Pantauan Merapi - Ngandong",
+      "lat": -7.59531723,
+      "lng": 110.41018431,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PantauanMerapi_Ngandong.stream.m3u8"
+    },
+    {
+      "name": "PantauanMerapi_Turgo",
+      "alias_name": "Pantauan Merapi - Turgo",
+      "lat": -7.58789853,
+      "lng": 110.42227276,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PantauanMerapi_Turgo.stream.m3u8"
+    },
+    {
+      "name": "TamanDenggung1",
+      "alias_name": "Taman Denggung 1",
+      "lat": -7.72115741,
+      "lng": 110.35978726,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TamanDenggung1.stream.m3u8"
+    },
+    {
+      "name": "TamanDenggung2",
+      "alias_name": "Taman Denggung 2",
+      "lat": -7.72144261,
+      "lng": 110.35989761,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TamanDenggung2.stream.m3u8"
+    },
+    {
+      "name": "TamanDenggung3",
+      "alias_name": "Taman Denggung 3",
+      "lat": -7.72074408,
+      "lng": 110.36007489,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TamanDenggung3.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Beran2",
+      "alias_name": "Simpang Beran view Utara",
+      "lat": -7.71143434,
+      "lng": 110.35725103,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Beran2.stream.m3u8"
+    },
+    {
+      "name": "Perempatan_Beran3",
+      "alias_name": "Simpang Beran view Selatan",
+      "lat": -7.71140776,
+      "lng": 110.35750718,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Perempatan_Beran3.stream.m3u8"
+    },
+    {
+      "name": "KalurahanTridadiSelatan",
+      "alias_name": "Kalurahan Tridadi (arah Selatan)",
+      "lat": -7.71342458,
+      "lng": 110.35630583,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanTridadiSelatan.stream.m3u8"
+    },
+    {
+      "name": "MasjidAgungSlemanSelatan",
+      "alias_name": "Masjid Agung Sleman arah Selatan",
+      "lat": -7.71428315,
+      "lng": 110.3561134,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/MasjidAgungSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "KalurahanTridadiUtara",
+      "alias_name": "Kalurahan Tridadi (arah Utara)",
+      "lat": -7.71290264,
+      "lng": 110.35646599,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanTridadiUtara.stream.m3u8"
+    },
+    {
+      "name": "MasjidAgungSlemanUtara",
+      "alias_name": "Masjid Agung Sleman arah Utara",
+      "lat": -7.71429358,
+      "lng": 110.35608972,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/MasjidAgungSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "SekdaSlemanSelatan",
+      "alias_name": "Sekretariat Daerah Sleman (arah selatan)",
+      "lat": -7.71632301,
+      "lng": 110.35528715,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SekdaSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "BKPPSlemanUtara",
+      "alias_name": "BKPP Sleman (arah utara)",
+      "lat": -7.71673264,
+      "lng": 110.35508931,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BKPPSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "DisperindagSlemanUtara",
+      "alias_name": "Disperindag Sleman (arah utara)",
+      "lat": -7.71802804,
+      "lng": 110.3545831,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DisperindagSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "PertigaanBapedaSlemanTimur",
+      "alias_name": "Pertigaan Bappeda Sleman (arah timur)",
+      "lat": -7.71900429,
+      "lng": 110.35395124,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanBapedaSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "SekdaSlemanUtara",
+      "alias_name": "Sekretariat Daerah Sleman (arah utara)",
+      "lat": -7.71620795,
+      "lng": 110.35533883,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SekdaSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "BKPPSlemanSelatan",
+      "alias_name": "BKPP Sleman (arah selatan)",
+      "lat": -7.71680403,
+      "lng": 110.35506642,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BKPPSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "DisperindagSlemanSelatan",
+      "alias_name": "Disperindag Sleman (arah selatan)",
+      "lat": -7.71808116,
+      "lng": 110.35455584,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DisperindagSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "PertigaanBapedaSlemanUtara",
+      "alias_name": "Pertigaan Bappeda Sleman (arah utara)",
+      "lat": -7.71911061,
+      "lng": 110.35415509,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanBapedaSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "DLHSlemanBarat",
+      "alias_name": "DLH Sleman (arah barat)",
+      "lat": -7.71964734,
+      "lng": 110.35510717,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DLHSlemanBarat.stream.m3u8"
+    },
+    {
+      "name": "DisbudSleman",
+      "alias_name": "Disbud Sleman",
+      "lat": -7.71987676,
+      "lng": 110.35571005,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DisbudSleman.stream.m3u8"
+    },
+    {
+      "name": "KP2KSSlemanTimur",
+      "alias_name": "KP2KS Sleman (arah Timur)",
+      "lat": -7.72039459,
+      "lng": 110.35682595,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KP2KSSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "PertigaanLapDenggungTimur",
+      "alias_name": "Pertigaan Lapangan Denggung (arah timur)",
+      "lat": -7.72151495,
+      "lng": 110.35956334,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanLapDenggungTimur.stream.m3u8"
+    },
+    {
+      "name": "PertigaanLapDenggungBarat",
+      "alias_name": "Pertigaan Lapangan Denggung (arah barat)",
+      "lat": -7.72145648,
+      "lng": 110.35942386,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanLapDenggungBarat.stream.m3u8"
+    },
+    {
+      "name": "DenggungBarat",
+      "alias_name": "Simpang Denggung (arah Barat)",
+      "lat": -7.72182607,
+      "lng": 110.36129094,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungBarat.stream.m3u8"
+    },
+    {
+      "name": "DenggungSelatan",
+      "alias_name": "Simpang Denggung (arah selatan)",
+      "lat": -7.7218245,
+      "lng": 110.36121279,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungSelatan.stream.m3u8"
+    },
+    {
+      "name": "DLHSlemanTimur",
+      "alias_name": "DLH Sleman (arah timur)",
+      "lat": -7.71970504,
+      "lng": 110.35521241,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DLHSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "DisparSlemanBarat",
+      "alias_name": "Dispar Sleman (arah barat)/GOR Tenis",
+      "lat": -7.72092655,
+      "lng": 110.35805969,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DisparSlemanBarat.stream.m3u8"
+    },
+    {
+      "name": "PengadilanSlemanSelatan",
+      "alias_name": "Pengadilan Negeri Sleman (arah selatan)",
+      "lat": -7.721105,
+      "lng": 110.3589817,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PengadilanSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "DenggungTimur",
+      "alias_name": "Simpang Denggung (arah timur)",
+      "lat": -7.72160669,
+      "lng": 110.36149269,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungTimur.stream.m3u8"
+    },
+    {
+      "name": "DenggungUtara",
+      "alias_name": "Simpang Denggung (arah utara)",
+      "lat": -7.72148226,
+      "lng": 110.36127789,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DenggungUtara.stream.m3u8"
+    },
+    {
+      "name": "SlemanCityHall",
+      "alias_name": "Sleman City Hall",
+      "lat": -7.71970428,
+      "lng": 110.3608037,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SlemanCityHall.stream.m3u8"
+    },
+    {
+      "name": "LapDenggungSelatan",
+      "alias_name": "Lapangan Denggung (arah selatan)",
+      "lat": -7.72065487,
+      "lng": 110.35990571,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/LapDenggungSelatan.stream.m3u8"
+    },
+    {
+      "name": "LapDenggungUtara",
+      "alias_name": "Lapangan Denggung (arah utara)",
+      "lat": -7.72054171,
+      "lng": 110.35995677,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/LapDenggungUtara.stream.m3u8"
+    },
+    {
+      "name": "PerpusSlemanTimur",
+      "alias_name": "Perpustakaan Sleman (arah timur)",
+      "lat": -7.72033827,
+      "lng": 110.36007107,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerpusSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "DishubSlemanBarat",
+      "alias_name": "Dishub Sleman (arah Barat)",
+      "lat": -7.71867191,
+      "lng": 110.35205989,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DishubSlemanBarat.stream.m3u8"
+    },
+    {
+      "name": "DishubSlemanTimur",
+      "alias_name": "Dishub Sleman (arah Timur)",
+      "lat": -7.71864117,
+      "lng": 110.35205272,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DishubSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "PertigaanPangukan1",
+      "alias_name": "Pertigaan Pangukan (arah timur)",
+      "lat": -7.71276801,
+      "lng": 110.34338507,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPangukan1.stream.m3u8"
+    },
+    {
+      "name": "PertigaanPangukan2",
+      "alias_name": "Pertigaan Pangukan (arah barat)",
+      "lat": -7.71266085,
+      "lng": 110.34360588,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPangukan2.stream.m3u8"
+    },
+    {
+      "name": "PertigaanPangukan3",
+      "alias_name": "Pertigaan Pangukan (arah selatan)",
+      "lat": -7.7127401,
+      "lng": 110.34352589,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPangukan3.stream.m3u8"
+    },
+    {
+      "name": "GORPangukanUtara",
+      "alias_name": "GOR Pangukan (arah barat)",
+      "lat": -7.71008858,
+      "lng": 110.34611496,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/GORPangukanBarat.stream.m3u8"
+    },
+    {
+      "name": "GORPangukanSelatan",
+      "alias_name": "GOR Pangukan (arah selatan)",
+      "lat": -7.71023969,
+      "lng": 110.34601324,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/GORPangukanSelatan.stream.m3u8"
+    },
+    {
+      "name": "DistanSlemanSelatan",
+      "alias_name": "Dinas Pertanian Sleman (arah selatan)",
+      "lat": -7.70776036,
+      "lng": 110.34744274,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DistanSlemanSelatan.stream.m3u8"
+    },
+    {
+      "name": "DistanSlemanUtara",
+      "alias_name": "Dinas Pertanian Sleman (arah utara)",
+      "lat": -7.70798897,
+      "lng": 110.34737501,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DistanSlemanUtara.stream.m3u8"
+    },
+    {
+      "name": "KominfoSlemanBelakangBarat",
+      "alias_name": "Kominfo Sleman (belakang arah barat)",
+      "lat": -7.71772516,
+      "lng": 110.35552044,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KominfoSlemanBelakangBarat.stream.m3u8"
+    },
+    {
+      "name": "KominfoSlemanBelakangTimur",
+      "alias_name": "Kominfo Sleman (belakang arah timur)",
+      "lat": -7.71789947,
+      "lng": 110.35591228,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KominfoSlemanBelakangTimur.stream.m3u8"
+    },
+    {
+      "name": "JalanCandiGebangTimur",
+      "alias_name": "Jalan Candi Gebang (arah barat)",
+      "lat": -7.71795339,
+      "lng": 110.35627765,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/JalanCandiGebangTimur.stream.m3u8"
+    },
+    {
+      "name": "RumahDinasBupatiSlemanTimur",
+      "alias_name": "Rumah Dinas Bupati Sleman (arah Timur)",
+      "lat": -7.71791747,
+      "lng": 110.35617717,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/RumahDinasBupatiSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "GudangObatTimur",
+      "alias_name": "Gudang Obat Sleman (arah timur)",
+      "lat": -7.71821544,
+      "lng": 110.35890998,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/GudangObatTimur.stream.m3u8"
+    },
+    {
+      "name": "GudangObatBarat",
+      "alias_name": "Gudang Obat Sleman (arah barat)",
+      "lat": -7.71822787,
+      "lng": 110.35880216,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/GudangObatBarat.stream.m3u8"
+    },
+    {
+      "name": "DPUSlemanBarat",
+      "alias_name": "DPU Sleman (arah barat)",
+      "lat": -7.71828752,
+      "lng": 110.35976977,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DPUSlemanBarat.stream.m3u8"
+    },
+    {
+      "name": "DPUSlemanTimur",
+      "alias_name": "DPU Sleman (arah timur)",
+      "lat": -7.71820471,
+      "lng": 110.35994255,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DPUSlemanTimur.stream.m3u8"
+    },
+    {
+      "name": "JalanMerbabu",
+      "alias_name": "Jalan Merbabu",
+      "lat": -7.71899861,
+      "lng": 110.35987016,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/JalanMerbabu.stream.m3u8"
+    },
+    {
+      "name": "PertigaanDPUSleman",
+      "alias_name": "Pertigaan DPU Sleman",
+      "lat": -7.71806957,
+      "lng": 110.36035983,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanDPUSleman.stream.m3u8"
+    },
+    {
+      "name": "KalurahanTirtoadiUtara",
+      "alias_name": "Kalurahan Tirtoadi (arah utara)",
+      "lat": -7.7399778,
+      "lng": 110.32366052,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanTirtoadiUtara.stream.m3u8"
+    },
+    {
+      "name": "KalurahanTirtoadiSelatan",
+      "alias_name": "Kalurahan Tirtoadi (arah selatan)",
+      "lat": -7.74012398,
+      "lng": 110.3235995,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanTirtoadiSelatan.stream.m3u8"
+    },
+    {
+      "name": "KalurahanMargokatonUtara",
+      "alias_name": "Kalurahan Margokaton (arah utara)",
+      "lat": -7.71549498,
+      "lng": 110.29003094,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanMargokatonUtara.stream.m3u8"
+    },
+    {
+      "name": "KalurahanMargokatonSelatan",
+      "alias_name": "Kalurahan Margokaton (arah selatan)",
+      "lat": -7.71562402,
+      "lng": 110.28982708,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanMargokatonSelatan.stream.m3u8"
+    },
+    {
+      "name": "KalurahanSidomoyoUtara",
+      "alias_name": "Kalurahan Sidomoyo (arah Utara)",
+      "lat": -7.76377976,
+      "lng": 110.32040949,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanSidomoyoUtara.stream.m3u8"
+    },
+    {
+      "name": "KalurahanBanyurejoSelatan",
+      "alias_name": "Kalurahan Banyurejo (arah selatan)",
+      "lat": -7.70083799,
+      "lng": 110.28847933,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanBanyurejoSelatan.stream.m3u8"
+    },
+    {
+      "name": "KalurahanBanyurejoUtara",
+      "alias_name": "Kalurahan Banyurejo (arah utara)",
+      "lat": -7.7009257,
+      "lng": 110.28836936,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanBanyurejoUtara.stream.m3u8"
+    },
+    {
+      "name": "KalurahanSelomartaniUtara",
+      "alias_name": "KalurahanSelomartaniUtara",
+      "lat": -7.7320635,
+      "lng": 110.46067007,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanSelomartaniUtara.stream.m3u8"
+    },
+    {
+      "name": "KalurahanSelomartaniSelatan",
+      "alias_name": "KalurahanSelomartaniSelatan",
+      "lat": -7.73213792,
+      "lng": 110.46074518,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanSelomartaniSelatan.stream.m3u8"
+    },
+    {
+      "name": "PerempatanPatran",
+      "alias_name": "PerempatanPatran",
+      "lat": -7.77918131,
+      "lng": 110.34101216,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanPatran.stream.m3u8"
+    },
+    {
+      "name": "PerempatanTajem",
+      "alias_name": "Simpang Tajem",
+      "lat": -7.75111361,
+      "lng": 110.43421237,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanTajem.stream.m3u8"
+    },
+    {
+      "name": "PerempatanStan",
+      "alias_name": "Simpang Pasar Stan",
+      "lat": -7.76155874,
+      "lng": 110.43267824,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanStan.stream.m3u8"
+    },
+    {
+      "name": "PatungElangStadionMaguwoharjo1",
+      "alias_name": "Patung Elang Stadion Maguwoharjo (arah timur)",
+      "lat": -7.75032609,
+      "lng": 110.42222882,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PatungElangStadionMaguwoharjo1.stream.m3u8"
+    },
+    {
+      "name": "PatungElangStadionMaguwoharjo2",
+      "alias_name": "Patung Elang Stadion Maguwoharjo (arah barat)",
+      "lat": -7.75040838,
+      "lng": 110.42276825,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PatungElangStadionMaguwoharjo2.stream.m3u8"
+    },
+    {
+      "name": "PertigaanStadionMaguwoharjo2",
+      "alias_name": "Pertigaan Stadion Maguwoharjo (arah timur2)",
+      "lat": -7.74976222,
+      "lng": 110.41959457,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanStadionMaguwoharjo2.stream.m3u8"
+    },
+    {
+      "name": "PertigaanStadionMaguwoharjo1",
+      "alias_name": "Pertigaan Stadion Maguwoharjo (arah timur)",
+      "lat": -7.74992479,
+      "lng": 110.41975679,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanStadionMaguwoharjo1.stream.m3u8"
+    },
+    {
+      "name": "PertigaanStadionMaguwoharjo4",
+      "alias_name": "Pertigaan Stadion Maguwoharjo (arah selatan)",
+      "lat": -7.74990731,
+      "lng": 110.41947559,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanStadionMaguwoharjo4.stream.m3u8"
+    },
+    {
+      "name": "PertigaanStadionMaguwoharjo3",
+      "alias_name": "Pertigaan Stadion Maguwoharjo (arah utara)",
+      "lat": -7.74958222,
+      "lng": 110.41949014,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanStadionMaguwoharjo3.stream.m3u8"
+    },
+    {
+      "name": "StadionMaguwoharjoHalaman",
+      "alias_name": "Halaman Stadion Maguwoharjo",
+      "lat": -7.74978488,
+      "lng": 110.41930151,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/StadionMaguwoharjoHalaman.stream.m3u8"
+    },
+    {
+      "name": "Babarsari1",
+      "alias_name": "Babarsari1",
+      "lat": -7.77427266,
+      "lng": 110.41590035,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Babarsari1.stream.m3u8"
+    },
+    {
+      "name": "Babarsari2",
+      "alias_name": "Babarsari2",
+      "lat": -7.77421951,
+      "lng": 110.4158467,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Babarsari2.stream.m3u8"
+    },
+    {
+      "name": "SimpangKronggahan",
+      "alias_name": "Simpang Ringroad Kronggahan",
+      "lat": -7.74512346,
+      "lng": 110.34935724,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKronggahan.stream.m3u8"
+    },
+    {
+      "name": "SimpangKronggahan1",
+      "alias_name": "Simpang Kronggahan-Kebon Agung (arah Timur)",
+      "lat": -7.73775182,
+      "lng": 110.35196533,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKronggahan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangKronggahan2",
+      "alias_name": "Simpang Kronggahan-Kebon Agung (arah Utara)",
+      "lat": -7.73763331,
+      "lng": 110.35155774,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKronggahan2.stream.m3u8"
+    },
+    {
+      "name": "DepanSMP2Berbah",
+      "alias_name": "Depan SMP 2 Berbah",
+      "lat": -7.80458912,
+      "lng": 110.44448052,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanSMP2Berbah.stream.m3u8"
+    },
+    {
+      "name": "DepanSMP2BerbahTimur",
+      "alias_name": "Depan SMP 2 Berbah (arah timur)",
+      "lat": -7.80460073,
+      "lng": 110.44459052,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanSMP2BerbahTimur.stream.m3u8"
+    },
+    {
+      "name": "KapanewonMinggir",
+      "alias_name": "KapanewonMinggir",
+      "lat": -7.72569009,
+      "lng": 110.23507496,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KapanewonMinggir.stream.m3u8"
+    },
+    {
+      "name": "SimpangJambon1",
+      "alias_name": "Simpang Jambon (selatan beringin)",
+      "lat": -7.76176412,
+      "lng": 110.34545887,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangJambon1.stream.m3u8"
+    },
+    {
+      "name": "SimpangJambon2",
+      "alias_name": "Simpang Jambon (barat beringin)",
+      "lat": -7.76196143,
+      "lng": 110.34530803,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangJambon2.stream.m3u8"
+    },
+    {
+      "name": "DepanPuskesmasCangkringanBarat",
+      "alias_name": "Depan Puskesmas Cangkringan (arah barat)",
+      "lat": -7.66494806,
+      "lng": 110.4563351,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanPuskesmasCangkringanBarat.stream.m3u8"
+    },
+    {
+      "name": "DepanPuskesmasCangkringanTimur",
+      "alias_name": "Depan Puskesmas Cangkringan (arah timur)",
+      "lat": -7.66490287,
+      "lng": 110.45659259,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanPuskesmasCangkringanTimur.stream.m3u8"
+    },
+    {
+      "name": "SimpangGedonganSleman",
+      "alias_name": "Simpang Gedongan Sleman",
+      "lat": -7.75959052,
+      "lng": 110.25733966,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangGedonganSleman.stream.m3u8"
+    },
+    {
+      "name": "GORKlebengan",
+      "alias_name": "GOR Klebengan",
+      "lat": -7.76715898,
+      "lng": 110.38610307,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/GORKlebengan.stream.m3u8"
+    },
+    {
+      "name": "SimpangBarekSelatan",
+      "alias_name": "Simpang Barek (arah selatan)",
+      "lat": -7.765616,
+      "lng": 110.378571,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangBarekSelatan.stream.m3u8"
+    },
+    {
+      "name": "SimpangBarekUtara",
+      "alias_name": "Simpang Barek (arah utara)",
+      "lat": -7.765998,
+      "lng": 110.378399,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangBarekUtara.stream.m3u8"
+    },
+    {
+      "name": "SimpangKarangasem",
+      "alias_name": "Simpang Karangasem",
+      "lat": -7.76814981,
+      "lng": 110.38745694,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKarangasem.stream.m3u8"
+    },
+    {
+      "name": "SimpangPerumnas1",
+      "alias_name": "Simpang Perumnas-Selokan Mataram (arah barat)",
+      "lat": -7.77107648,
+      "lng": 110.40517711,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPerumnas1.stream.m3u8"
+    },
+    {
+      "name": "SimpangPerumnas2",
+      "alias_name": "Simpang Perumnas-Selokan Mataram (arah timur)",
+      "lat": -7.77114291,
+      "lng": 110.40499606,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPerumnas2.stream.m3u8"
+    },
+    {
+      "name": "SimpangWahidHasyim1",
+      "alias_name": "Simpang Wahid Hasyim1",
+      "lat": -7.76915512,
+      "lng": 110.40216255,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangWahidHasyim1.stream.m3u8"
+    },
+    {
+      "name": "SimpangWahidHasyim2",
+      "alias_name": "Simpang Wahid Hasyim 2",
+      "lat": -7.76900634,
+      "lng": 110.40199758,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangWahidHasyim2.stream.m3u8"
+    },
+    {
+      "name": "SimpangTantular1",
+      "alias_name": "Simpang Tantular-Selokan Mataram (arah timur)",
+      "lat": -7.7679695,
+      "lng": 110.39578162,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangTantular1.stream.m3u8"
+    },
+    {
+      "name": "SimpangTantular2",
+      "alias_name": "Simpang Tantular-Selokan Mataram (arah selatan)",
+      "lat": -7.7678965,
+      "lng": 110.39589627,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangTantular2.stream.m3u8"
+    },
+    {
+      "name": "UPN1",
+      "alias_name": "Bundaran Seturan UPN (arah selatan)",
+      "lat": -7.7643061,
+      "lng": 110.41102935,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/UPN1.stream.m3u8"
+    },
+    {
+      "name": "SimpangSeturan1",
+      "alias_name": "Simpang Seturan-Selokan Mataram (arah barat)",
+      "lat": -7.77232142,
+      "lng": 110.40934189,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangSeturan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangSeturan2",
+      "alias_name": "Simpang Seturan-Selokan Mataram (arah timur)",
+      "lat": -7.77237292,
+      "lng": 110.40925129,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangSeturan2.stream.m3u8"
+    },
+    {
+      "name": "SimpangCitroli",
+      "alias_name": "Simpang Citroli",
+      "lat": -7.77341694,
+      "lng": 110.40899575,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangCitroli.stream.m3u8"
+    },
+    {
+      "name": "UPN2",
+      "alias_name": "Bundaran Seturan UPN (arah timur)",
+      "lat": -7.76423236,
+      "lng": 110.41121509,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/UPN2.stream.m3u8"
+    },
+    {
+      "name": "UPN3",
+      "alias_name": "Bundaran Seturan UPN (arah barat)",
+      "lat": -7.76421242,
+      "lng": 110.41103739,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/UPN3.stream.m3u8"
+    },
+    {
+      "name": "PertigaanBapedaSlemanBarat1",
+      "alias_name": "Pertigaan Bappeda Sleman (arah barat)",
+      "lat": -7.7191231,
+      "lng": 110.35402826,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanBapedaSlemanBarat1.stream.m3u8"
+    },
+    {
+      "name": "PosPolisiJantiBarat",
+      "alias_name": "Pos Polisi Janti (arah barat)",
+      "lat": -7.78319544,
+      "lng": 110.41069727,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PosPolisiJantiBarat.stream.m3u8"
+    },
+    {
+      "name": "PosPolisiJantiTimur",
+      "alias_name": "Pos Polisi Janti (arah timur)",
+      "lat": -7.78319008,
+      "lng": 110.4108931,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PosPolisiJantiTimur.stream.m3u8"
+    },
+    {
+      "name": "SimpangDamaiPalagan1",
+      "alias_name": "Simpang Damai Palagan1",
+      "lat": -7.7303076,
+      "lng": 110.37921663,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangDamaiPalagan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangDamaiPalagan2",
+      "alias_name": "Simpang Damai Palagan2",
+      "lat": -7.73008066,
+      "lng": 110.37922964,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangDamaiPalagan2.stream.m3u8"
+    },
+    {
+      "name": "PusTempel1A",
+      "alias_name": "Puskesmas Tempel 1 (arah selatan)",
+      "lat": -7.65840666,
+      "lng": 110.32694191,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PusTempel1A.stream.m3u8"
+    },
+    {
+      "name": "PusTempel1B",
+      "alias_name": "Puskesmas Tempel 1 (arah utara)",
+      "lat": -7.65824517,
+      "lng": 110.32684669,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PusTempel1B.stream.m3u8"
+    },
+    {
+      "name": "KapanewonDepok1",
+      "alias_name": "Kapanewon Depok (gerbang masuk)",
+      "lat": -7.75872436,
+      "lng": 110.39367912,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KapanewonDepok1.stream.m3u8"
+    },
+    {
+      "name": "KapanewonDepok2",
+      "alias_name": "Kapanewon Depok (gerbang keluar)",
+      "lat": -7.75865901,
+      "lng": 110.3939402,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KapanewonDepok2.stream.m3u8"
+    },
+    {
+      "name": "KapanewonSeyegan1",
+      "alias_name": "Kapanewon Seyegan (gerbang masuk)",
+      "lat": -7.72140516,
+      "lng": 110.30844362,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KapanewonSeyegan1.stream.m3u8"
+    },
+    {
+      "name": "KapanewonSeyegan2",
+      "alias_name": "Kapanewon Seyegan (gerbang keluar)",
+      "lat": -7.7211035,
+      "lng": 110.30854979,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KapanewonSeyegan2.stream.m3u8"
+    },
+    {
+      "name": "KalurahanMargomulyo",
+      "alias_name": "Kalurahan Margomulyo",
+      "lat": -7.72063735,
+      "lng": 110.30884985,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanMargomulyo.stream.m3u8"
+    },
+    {
+      "name": "DepanPusSeyegan1",
+      "alias_name": "Puskesmas Seyegan (arah Barat)",
+      "lat": -7.71909501,
+      "lng": 110.30094756,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanPusSeyegan1.stream.m3u8"
+    },
+    {
+      "name": "DepanPusSeyegan2",
+      "alias_name": "Puskesmas Seyegan (arah Timur)",
+      "lat": -7.71921726,
+      "lng": 110.30128288,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanPusSeyegan2.stream.m3u8"
+    },
+    {
+      "name": "SimpangBalangan1",
+      "alias_name": "Simpang Balangan (arah timur)",
+      "lat": -7.71635212,
+      "lng": 110.26955213,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangBalangan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangBalangan2",
+      "alias_name": "Simpang Balangan (arah Barat)",
+      "lat": -7.7164312,
+      "lng": 110.2696916,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangBalangan2.stream.m3u8"
+    },
+    {
+      "name": "MandalaSeyeganTimur",
+      "alias_name": "Mandala Seyegan (arah timur)",
+      "lat": -7.71776802,
+      "lng": 110.2967711,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/MandalaSeyeganTimur.stream.m3u8"
+    },
+    {
+      "name": "MandalaSeyeganBarat",
+      "alias_name": "Mandala Seyegan (arah barat)",
+      "lat": -7.71772885,
+      "lng": 110.29659736,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/MandalaSeyeganBarat.stream.m3u8"
+    },
+    {
+      "name": "SimpangPrambanan1",
+      "alias_name": "Simpang Prambanan (arah Barat/Jogja)",
+      "lat": -7.75569126,
+      "lng": 110.48914709,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPrambanan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangPrambanan2",
+      "alias_name": "Simpang Prambanan (arah Klaten/timur)",
+      "lat": -7.75539362,
+      "lng": 110.48908541,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPrambanan2.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasarHewan1",
+      "alias_name": "Simpang Pasar Hewan Sleman (arah timur)",
+      "lat": -7.80302793,
+      "lng": 110.31001844,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPasarHewan1.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasarHewan2",
+      "alias_name": "Simpang Pasar Hewan Sleman (arah barat)",
+      "lat": -7.80310601,
+      "lng": 110.31014688,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPasarHewan2.stream.m3u8"
+    },
+    {
+      "name": "KalurahanSendangadi",
+      "alias_name": "Kalurahan Sendangadi",
+      "lat": -7.73721408,
+      "lng": 110.36277076,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanSendangadi.stream.m3u8"
+    },
+    {
+      "name": "DepanPMKSleman",
+      "alias_name": "Dinas PMK Sleman (arah barat)",
+      "lat": -7.71819175,
+      "lng": 110.35507945,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanPMKSleman.stream.m3u8"
+    },
+    {
+      "name": "LapanganPemdaSlemanSelatan4",
+      "alias_name": "Lapangan Pemda Sleman (sisi selatan) 4",
+      "lat": -7.71890668,
+      "lng": 110.35498263,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/LapanganPemdaSlemanSelatan4.stream.m3u8"
+    },
+    {
+      "name": "KalurahanTrihanggo",
+      "alias_name": "Kalurahan Trihanggo",
+      "lat": -7.76131562,
+      "lng": 110.34518457,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanTrihanggo.stream.m3u8"
+    },
+    {
+      "name": "SelokanKabupaten1",
+      "alias_name": "Simpang Selokan Mataram-Jl. Kabupaten (arah utara)",
+      "lat": -7.75421341,
+      "lng": 110.34703571,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SelokanKabupaten1.stream.m3u8"
+    },
+    {
+      "name": "SelokanKabupaten2",
+      "alias_name": "Simpang Selokan Mataram-Jl. Kabupaten (arah selatan)",
+      "lat": -7.75403521,
+      "lng": 110.34715448,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SelokanKabupaten2.stream.m3u8"
+    },
+    {
+      "name": "BanyumiliKabupaten1",
+      "alias_name": "Simpang Banyumili-Kabupaten (arah utara)",
+      "lat": -7.77046872,
+      "lng": 110.34312601,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BanyumiliKabupaten1.stream.m3u8"
+    },
+    {
+      "name": "BanyumiliKabupaten2",
+      "alias_name": "Simpang Banyumili-Kabupaten (arah selatan)",
+      "lat": -7.77029456,
+      "lng": 110.34319503,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BanyumiliKabupaten2.stream.m3u8"
+    },
+    {
+      "name": "KalurahanSumberrahayu",
+      "alias_name": "Kalurahan Sumberrahayu (arah selatan)",
+      "lat": -7.80031104,
+      "lng": 110.24578657,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KalurahanSumberrahayu.stream.m3u8"
+    },
+    {
+      "name": "TuguKlampisMoyudan1",
+      "alias_name": "Tugu Ijo Klampis (arah utara)",
+      "lat": -7.7896418,
+      "lng": 110.24877702,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TuguKlampisMoyudan1.stream.m3u8"
+    },
+    {
+      "name": "TuguKlampisMoyudan2",
+      "alias_name": "Tugu Ijo Klampis (arah selatan)",
+      "lat": -7.78982902,
+      "lng": 110.24872884,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TuguKlampisMoyudan2.stream.m3u8"
+    },
+    {
+      "name": "JembatanKrasakMagelang",
+      "alias_name": "Jembatan Krasak (arah Magelang)",
+      "lat": -7.645906,
+      "lng": 110.324141,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/JembatanKrasakMagelang.stream.m3u8"
+    },
+    {
+      "name": "JembatanKrasakJogja",
+      "alias_name": "Jembatan Krasak (arah Jogja)",
+      "lat": -7.645823,
+      "lng": 110.323897,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/JembatanKrasakJogja.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasarSleman1",
+      "alias_name": "Simpang Pasar Sleman-Jl. Magelang (arah selatan)",
+      "lat": -7.7012391,
+      "lng": 110.34875485,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPasarSleman1.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasarSleman2",
+      "alias_name": "Simpang Pasar Sleman-Jl. Magelang (arah barat)",
+      "lat": -7.7010888,
+      "lng": 110.3485679,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPasarSleman2.stream.m3u8"
+    },
+    {
+      "name": "SimpangPasarSleman3",
+      "alias_name": "Simpang Pasar Sleman-Jl. Magelang (arah utara)",
+      "lat": -7.70092395,
+      "lng": 110.3484928,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangPasarSleman3.stream.m3u8"
+    },
+    {
+      "name": "RSUDMorangan1",
+      "alias_name": "RSUD Morangan (arah utara)",
+      "lat": -7.68710309,
+      "lng": 110.34165488,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/RSUDMorangan1.stream.m3u8"
+    },
+    {
+      "name": "RSUDMorangan2",
+      "alias_name": "RSUD Morangan (arah selatan)",
+      "lat": -7.68729735,
+      "lng": 110.34180658,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/RSUDMorangan2.stream.m3u8"
+    },
+    {
+      "name": "TempelBawah1",
+      "alias_name": "Tempel Bawah (belokan)",
+      "lat": -7.64716763,
+      "lng": 110.32449135,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TempelBawah1.stream.m3u8"
+    },
+    {
+      "name": "TempelBawah2",
+      "alias_name": "Tempel Bawah (arah utara)",
+      "lat": -7.6470531,
+      "lng": 110.3245913,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TempelBawah2.stream.m3u8"
+    },
+    {
+      "name": "TempelBawah3",
+      "alias_name": "Tempel Bawah (turunan)",
+      "lat": -7.64690423,
+      "lng": 110.32476832,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TempelBawah3.stream.m3u8"
+    },
+    {
+      "name": "TuguKaliurang",
+      "alias_name": "Tugu Kaliurang (Tugu Udang)",
+      "lat": -7.60335513,
+      "lng": 110.42696162,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TuguKaliurang.stream.m3u8"
+    },
+    {
+      "name": "TuguKaliurangWisma",
+      "alias_name": "Tugu Kaliurang arah Wisma",
+      "lat": -7.6032807,
+      "lng": 110.42688387,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TuguKaliurangWisma.stream.m3u8"
+    },
+    {
+      "name": "TuguKaliurangJogja",
+      "alias_name": "Tugu Kaliurang arah Jogja",
+      "lat": -7.60342764,
+      "lng": 110.42702873,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TuguKaliurangJogja.stream.m3u8"
+    },
+    {
+      "name": "PasarCebonganSelatan",
+      "alias_name": "Pasar Cebongan (arah selatan)",
+      "lat": -7.73028979,
+      "lng": 110.33131041,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PasarCebonganSelatan.stream.m3u8"
+    },
+    {
+      "name": "SimpangCebonganSelatan",
+      "alias_name": "Simpang Cebongan (arah Barat)",
+      "lat": -7.73112855,
+      "lng": 110.33098788,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangCebonganSelatan.stream.m3u8"
+    },
+    {
+      "name": "PendowoSelatan",
+      "alias_name": "Kalurahan Pandowoharjo (arah selatan)",
+      "lat": -7.70051389,
+      "lng": 110.36452199,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PendowoSelatan.stream.m3u8"
+    },
+    {
+      "name": "PendowoUtara",
+      "alias_name": "Kalurahan Pandowoharjo (arah utara)",
+      "lat": -7.7004222,
+      "lng": 110.36467149,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PendowoUtara.stream.m3u8"
+    },
+    {
+      "name": "BP4SlemanBarat",
+      "alias_name": "UPTD BP4 Wilayah IV Sleman (arah barat)",
+      "lat": -7.69710531,
+      "lng": 110.36134246,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BP4SlemanBarat.stream.m3u8"
+    },
+    {
+      "name": "PuskesmasNgemplak2Barat",
+      "alias_name": "Puskesmas Ngemplak 2 (arah barat)",
+      "lat": -7.70294525,
+      "lng": 110.44474642,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PuskesmasNgemplak2Barat.stream.m3u8"
+    },
+    {
+      "name": "PuskesmasNgemplak2Timur",
+      "alias_name": "Puskesmas Ngemplak 2 (arah timur)",
+      "lat": -7.70306218,
+      "lng": 110.4444326,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PuskesmasNgemplak2Timur.stream.m3u8"
+    },
+    {
+      "name": "PuskesmasMoyudanSelatan",
+      "alias_name": "Puskesmas Moyudan (arah selatan)",
+      "lat": -7.77605126,
+      "lng": 110.25260597,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PuskesmasMoyudanSelatan.stream.m3u8"
+    },
+    {
+      "name": "PuskesmasMoyudanUtara",
+      "alias_name": "Puskesmas Moyudan (arah utara)",
+      "lat": -7.77575528,
+      "lng": 110.25269759,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PuskesmasMoyudanUtara.stream.m3u8"
+    },
+    {
+      "name": "Simpang_UNY",
+      "alias_name": "Simpang UNY",
+      "lat": -7.77746703,
+      "lng": 110.3848511,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Simpang_UNY.stream.m3u8"
+    },
+    {
+      "name": "Simpang_Kolombo1",
+      "alias_name": "Simpang Kolombo (view Selatan)",
+      "lat": -7.777896,
+      "lng": 110.388766,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Simpang_Kolombo1.stream.m3u8"
+    },
+    {
+      "name": "Simpang_Kolombo2",
+      "alias_name": "Simpang Kolombo (view Barat)",
+      "lat": -7.77784175,
+      "lng": 110.38876192,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/Simpang_Kolombo2.stream.m3u8"
+    },
+    {
+      "name": "Simpang Ring Road Gamping (arah barat)",
+      "alias_name": null,
+      "lat": -7.80031059,
+      "lng": 110.32532716,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/RingRoadGampingBarat.stream.m3u8"
+    },
+    {
+      "name": "Simpang Ring Road Gamping (arah timur)",
+      "alias_name": null,
+      "lat": -7.80036905,
+      "lng": 110.3250459,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/RingRoadGampingTimur.stream.m3u8"
+    },
+    {
+      "name": "Simpang Kamdanen-Kapten Hariyadi",
+      "alias_name": "Simpang Kamdanen-Kapten Hariyadi",
+      "lat": -7.72006566,
+      "lng": 110.38317203,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/KamdanenHariyadi.stream.m3u8"
+    },
+    {
+      "name": "Simpang Pulowatu (arah barat)",
+      "alias_name": "Simpang Pulowatu (arah barat)",
+      "lat": -7.65975366,
+      "lng": 110.39514542,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PulowatuBarat.stream.m3u8"
+    },
+    {
+      "name": "Simpang Pulowatu (arah selatan)",
+      "alias_name": "Simpang Pulowatu (arah selatan)",
+      "lat": -7.65995071,
+      "lng": 110.39511717,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PulowatuSelatan.stream.m3u8"
+    },
+    {
+      "name": "Simpang Babarsari-Jl. Solo (arah barat)",
+      "alias_name": "Simpang Babarsari-Jl. Solo (arah barat)",
+      "lat": -7.78319916,
+      "lng": 110.41394206,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BabarsariSolo1.stream.m3u8"
+    },
+    {
+      "name": "Simpang Babarsari-Jl. Solo (arah timur)",
+      "alias_name": null,
+      "lat": -7.78325364,
+      "lng": 110.41404935,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/BabarsariSolo2.stream.m3u8"
+    },
+    {
+      "name": "Putar Balik Kalasan (depan Kapanewon Kalasan)",
+      "alias_name": "Putar Balik Kalasan (depan Kapanewon Kalasan)",
+      "lat": -7.77012167,
+      "lng": 110.46878689,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PutarBalikKalasan.stream.m3u8"
+    },
+    {
+      "name": "Simpang Kalasan (arah utara)",
+      "alias_name": null,
+      "lat": -7.76772372,
+      "lng": 110.47076782,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKalasanUtara.stream.m3u8"
+    },
+    {
+      "name": "Simpang Kalasan",
+      "alias_name": "Simpang Kalasan",
+      "lat": -7.76792371,
+      "lng": 110.47068447,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangKalasan.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Ngino 1",
+      "alias_name": "Pertigaan Pasar Ngino 1",
+      "lat": -7.70909903,
+      "lng": 110.29846787,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarNgino1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Ngino 2",
+      "alias_name": "Pertigaan Pasar Ngino 2",
+      "lat": -7.7091708,
+      "lng": 110.29857247,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarNgino2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Kapanewon Mlati 1",
+      "alias_name": null,
+      "lat": -7.7340522,
+      "lng": 110.3289915,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanKapMlati1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Kapanewon Mlati 2",
+      "alias_name": null,
+      "lat": -7.73416648,
+      "lng": 110.32900625,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanKapMlati2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Puskesmas Mlati 2 (arah selatan)",
+      "alias_name": "Pertigaan Puskesmas Mlati 2 (arah selatan)",
+      "lat": -7.73238708,
+      "lng": 110.32765017,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPuskesmasMlati2A.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Puskesmas Mlati 2 (arah barat)",
+      "alias_name": null,
+      "lat": -7.73265344,
+      "lng": 110.32762836,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPuskesmasMlati2B.stream.m3u8"
+    },
+    {
+      "name": "Perempatan Delingsari-Jln Wates (arah selatan)",
+      "alias_name": null,
+      "lat": -7.80134918,
+      "lng": 110.31991719,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanDelingsariJlnWates1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan Delingsari-Jln Wates (arah utara)",
+      "alias_name": null,
+      "lat": -7.80110736,
+      "lng": 110.31994133,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanDelingsariJlnWates2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Jangkang-Ngemplak (arah utara)",
+      "alias_name": "Pertigaan Pasar Jangkang-Ngemplak (arah utara)",
+      "lat": -7.70110379,
+      "lng": 110.44722319,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarJangkangNgemplak1Dan2A.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Jangkang-Ngemplak (arah selatan)",
+      "alias_name": "Pertigaan Pasar Jangkang-Ngemplak (arah selatan)",
+      "lat": -7.70122606,
+      "lng": 110.44729292,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarJangkangNgemplak1Dan2C.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Jangkang-Ngemplak (arah timur)",
+      "alias_name": "Pertigaan Pasar Jangkang-Ngemplak (arah timur)",
+      "lat": -7.70115429,
+      "lng": 110.44725537,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarJangkangNgemplak1Dan2B.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Puskesmas Ngemplak I (arah selatan)",
+      "alias_name": "Pertigaan Puskesmas Ngemplak I (arah selatan)",
+      "lat": -7.700014,
+      "lng": 110.46579749,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPuskesmasNgemplak1A.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Puskesmas Ngemplak I (arah barat)",
+      "alias_name": null,
+      "lat": -7.69972324,
+      "lng": 110.46566246,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPuskesmasNgemplak1B.stream.m3u8"
+    },
+    {
+      "name": "Perempatan Umbulharjo (gapura)",
+      "alias_name": null,
+      "lat": -7.62572655,
+      "lng": 110.43347305,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanUmbulharjo1.stream.m3u8"
+    },
+    {
+      "name": "Perempatan Umbulharjo (arah barat)",
+      "alias_name": null,
+      "lat": -7.62598309,
+      "lng": 110.43356625,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PerempatanUmbulharjo2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Kliwon (arah timur)",
+      "alias_name": null,
+      "lat": -7.80468347,
+      "lng": 110.44545139,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarKliwonBerbah1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Pasar Kliwon (arah barat)",
+      "alias_name": null,
+      "lat": -7.80468746,
+      "lng": 110.44534276,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPasarKliwonBerbah2.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Berbah Kalasan-Jl Solo (arah Jogja)",
+      "alias_name": null,
+      "lat": -7.77418064,
+      "lng": 110.46438908,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanBerbahKalasanJlnSolo1.stream.m3u8"
+    },
+    {
+      "name": "Pertigaan Berbah Kalasan-Jl Solo",
+      "alias_name": null,
+      "lat": -7.7740079,
+      "lng": 110.46426704,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanBerbahKalasanJlnSolo2.stream.m3u8"
+    },
+    {
+      "name": "Pos Polisi Bandara Adisucipto 1",
+      "alias_name": "Pos Polisi Bandara Adisucipto 1",
+      "lat": -7.783389,
+      "lng": 110.43809225,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PosPolisiAdisucipto1.stream.m3u8"
+    },
+    {
+      "name": "Pos Polisi Bandara Adisucipto 2",
+      "alias_name": null,
+      "lat": -7.783389,
+      "lng": 110.43786426,
+      "group_name": "Dinas Kominfo Sleman",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PosPolisiAdisucipto2.stream.m3u8"
+    },
+    {
+      "name": "ViewTambakboyo",
+      "alias_name": "Embung Tambakboyo",
+      "lat": -7.754747,
+      "lng": 110.414659,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewTambakboyo.stream.m3u8"
+    },
+    {
+      "name": "ViewGunungMerapi",
+      "alias_name": "Gunung Merapi (view dari Museum)",
+      "lat": -7.615944,
+      "lng": 110.424372,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewGunungMerapi.stream.m3u8"
+    },
+    {
+      "name": "ViewCandiBoko",
+      "alias_name": "Candi Ratu Boko",
+      "lat": -7.769285,
+      "lng": 110.487326,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewCandiBoko.stream.m3u8"
+    },
+    {
+      "name": "ViewBreksi",
+      "alias_name": "Tebing Breksi",
+      "lat": -7.781626,
+      "lng": 110.50447,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewBreksi.stream.m3u8"
+    },
+    {
+      "name": "ViewBukitKlangon",
+      "alias_name": "Gunung Merapi (view dari Klangon)",
+      "lat": -7.576855,
+      "lng": 110.45428,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewBukitKlangon.stream.m3u8"
+    },
+    {
+      "name": "ViewCandiIjo",
+      "alias_name": "Candi Ijo",
+      "lat": -7.784379,
+      "lng": 110.512664,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewCandiIjo.stream.m3u8"
+    },
+    {
+      "name": "ViewCandiSambisari",
+      "alias_name": "Candi Sambisari",
+      "lat": -7.762557,
+      "lng": 110.446451,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewCandiSambisari.stream.m3u8"
+    },
+    {
+      "name": "ViewCandiPrambanan",
+      "alias_name": "Candi Prambanan",
+      "lat": -7.753089,
+      "lng": 110.489049,
+      "group_name": "Dinas Kominfo DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-public/streams/ViewCandiPrambanan.stream.m3u8"
+    },
+    {
+      "name": "MaguwoBarat",
+      "alias_name": "Simpang Maguwo arah Barat",
+      "lat": -7.78345041,
+      "lng": 110.42944779,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/MaguwoBarat.stream.m3u8"
+    },
+    {
+      "name": "Tempel1",
+      "alias_name": "Tempel1",
+      "lat": -7.65411673,
+      "lng": 110.32578078,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Tempel1.stream.m3u8"
+    },
+    {
+      "name": "UIN2",
+      "alias_name": "Simpang UIN",
+      "lat": -7.78328573,
+      "lng": 110.39504621,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/UIN2.stream.m3u8"
+    },
+    {
+      "name": "SelokanMataram",
+      "alias_name": "Simpang Selokan Mataram - Jl. Magelang",
+      "lat": -7.76131041,
+      "lng": 110.36193258,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SelokanMataram.stream.m3u8"
+    },
+    {
+      "name": "Janti",
+      "alias_name": "Simpang Janti",
+      "lat": -7.78340429,
+      "lng": 110.41032127,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Janti.stream.m3u8"
+    },
+    {
+      "name": "Kronggahan",
+      "alias_name": "Kronggahan",
+      "lat": null,
+      "lng": null,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Kronggahan.stream.m3u8"
+    },
+    {
+      "name": "Besi",
+      "alias_name": "Besi",
+      "lat": -7.70051587,
+      "lng": 110.4152766,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Besi.stream.m3u8"
+    },
+    {
+      "name": "BandaraSelatan",
+      "alias_name": "Bandara Adi Sucipto Selatan",
+      "lat": -7.78374206,
+      "lng": 110.4379092,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BandaraSelatan.stream.m3u8"
+    },
+    {
+      "name": "Pogung",
+      "alias_name": "Pogung",
+      "lat": -7.76180625,
+      "lng": 110.36934969,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pogung.stream.m3u8"
+    },
+    {
+      "name": "Prambanan_TC",
+      "alias_name": "Simpang Prambanan (Traffic Counting)",
+      "lat": -7.75541294,
+      "lng": 110.48894267,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Prambanan_TC.stream.m3u8"
+    },
+    {
+      "name": "Condongcatur2",
+      "alias_name": "Condongcatur2",
+      "lat": -7.75833492,
+      "lng": 110.39565531,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Condongcatur2.stream.m3u8"
+    },
+    {
+      "name": "Bandara2",
+      "alias_name": "Bandara2",
+      "lat": null,
+      "lng": null,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Bandara2.stream.m3u8"
+    },
+    {
+      "name": "ProlimanBogem",
+      "alias_name": "Proliman Bogem",
+      "lat": -7.75656053,
+      "lng": 110.48186196,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/ProlimanBogem.stream.m3u8"
+    },
+    {
+      "name": "DemakIjo2",
+      "alias_name": "DemakIjo2",
+      "lat": null,
+      "lng": null,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DemakIjo2.stream.m3u8"
+    },
+    {
+      "name": "MaguwoTimur",
+      "alias_name": "Simpang Maguwo (view Timur)",
+      "lat": -7.78345572,
+      "lng": 110.43006068,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/MaguwoTimur.stream.m3u8"
+    },
+    {
+      "name": "Pelemgurih1",
+      "alias_name": "Simpang Pelemgurih (lampu merah utara)",
+      "lat": -7.79932689,
+      "lng": 110.33003961,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pelemgurih1.stream.m3u8"
+    },
+    {
+      "name": "Beran",
+      "alias_name": "Beran",
+      "lat": -7.71136485,
+      "lng": 110.35745221,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Beran.stream.m3u8"
+    },
+    {
+      "name": "Patran",
+      "alias_name": "Simpang Patran",
+      "lat": -7.77925108,
+      "lng": 110.34105587,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Patran.stream.m3u8"
+    },
+    {
+      "name": "BandaraBarat",
+      "alias_name": "Bandara Adi Sucipto Barat",
+      "lat": -7.78342673,
+      "lng": 110.43770739,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BandaraBarat.stream.m3u8"
+    },
+    {
+      "name": "Pelemgurih2",
+      "alias_name": "Simpang Pelemgurih (lampu merah timur)",
+      "lat": -7.79998062,
+      "lng": 110.33025686,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pelemgurih2.stream.m3u8"
+    },
+    {
+      "name": "KetandanBarat",
+      "alias_name": "Simpang Ketandan view Barat",
+      "lat": -7.81160618,
+      "lng": 110.4089053,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/KetandanBarat.stream.m3u8"
+    },
+    {
+      "name": "Gamping",
+      "alias_name": "Simpang Gamping",
+      "lat": -7.80051873,
+      "lng": 110.32511891,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Gamping.stream.m3u8"
+    },
+    {
+      "name": "BandaraTimur",
+      "alias_name": "Bandara Adi Sucipto Timur",
+      "lat": -7.78361317,
+      "lng": 110.43816938,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/BandaraTimur.stream.m3u8"
+    },
+    {
+      "name": "Bantulan",
+      "alias_name": "Simpang Bantulan",
+      "lat": -7.77469537,
+      "lng": 110.32189071,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Bantulan.stream.m3u8"
+    },
+    {
+      "name": "Maguwo2",
+      "alias_name": "Maguwo2",
+      "lat": -7.78335135,
+      "lng": 110.42967312,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Maguwo2.stream.m3u8"
+    },
+    {
+      "name": "DemakIjo1",
+      "alias_name": "Simpang Demak Ijo",
+      "lat": -7.77710295,
+      "lng": 110.33167094,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DemakIjo1.stream.m3u8"
+    },
+    {
+      "name": "Tempel_TC",
+      "alias_name": "Simpang Tempel (Traffic Counting)",
+      "lat": -7.65359108,
+      "lng": 110.3256763,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Tempel_TC.stream.m3u8"
+    },
+    {
+      "name": "SeturanSelatan",
+      "alias_name": "Seturan view Selatan",
+      "lat": -7.76190672,
+      "lng": 110.41190936,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SeturanSelatan.stream.m3u8"
+    },
+    {
+      "name": "Kamdanen",
+      "alias_name": "Simpang Kamdanen-Gito Gati",
+      "lat": -7.72045641,
+      "lng": 110.38296545,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Kamdanen.stream.m3u8"
+    },
+    {
+      "name": "SeturanUtara",
+      "alias_name": "Seturan view Utara",
+      "lat": -7.76158419,
+      "lng": 110.41209916,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SeturanUtara.stream.m3u8"
+    },
+    {
+      "name": "Maguwo1",
+      "alias_name": "Simpang Maguwo",
+      "lat": -7.78340668,
+      "lng": 110.42971222,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Maguwo1.stream.m3u8"
+    },
+    {
+      "name": "MaguwoUtara",
+      "alias_name": "Simpang Maguwo view Utara 2",
+      "lat": -7.78313901,
+      "lng": 110.42981739,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/MaguwoUtara.stream.m3u8"
+    },
+    {
+      "name": "KentunganBarat",
+      "alias_name": "Simpang Kentungan (arah barat)",
+      "lat": -7.75470401,
+      "lng": 110.3833169,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/KentunganBarat.stream.m3u8"
+    },
+    {
+      "name": "SeturanTimur",
+      "alias_name": "Simpang Seturan (view Timur)",
+      "lat": -7.76190404,
+      "lng": 110.41211269,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/SeturanTimur.stream.m3u8"
+    },
+    {
+      "name": "Denggung",
+      "alias_name": "Simpang Denggung",
+      "lat": -7.721785,
+      "lng": 110.361426,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Denggung.stream.m3u8"
+    },
+    {
+      "name": "Pakem",
+      "alias_name": "Pakem",
+      "lat": -7.66730958,
+      "lng": 110.41806788,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pakem.stream.m3u8"
+    },
+    {
+      "name": "Prambanan",
+      "alias_name": "Simpang Prambanan (arah timur)",
+      "lat": -7.755495,
+      "lng": 110.489275,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Prambanan.stream.m3u8"
+    },
+    {
+      "name": "GampingTimur",
+      "alias_name": "Simpang Gamping (arah timur)",
+      "lat": -7.80045094,
+      "lng": 110.32534286,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/GampingTimur.stream.m3u8"
+    },
+    {
+      "name": "GampingSelatan",
+      "alias_name": "Simpang Gamping (arah selatan)",
+      "lat": -7.80044426,
+      "lng": 110.32519404,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/GampingSelatan.stream.m3u8"
+    },
+    {
+      "name": "KentunganUtara",
+      "alias_name": "Simpang Kentungan (arah utara)",
+      "lat": -7.75456699,
+      "lng": 110.38340446,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/KentunganUtara.stream.m3u8"
+    },
+    {
+      "name": "DamaiTimur",
+      "alias_name": "Simpang Damai-Jakal",
+      "lat": -7.73456756,
+      "lng": 110.39528146,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/DamaiTimur.stream.m3u8"
+    },
+    {
+      "name": "CondongcaturUtara",
+      "alias_name": "Simpang Condongcatur (arah utara)",
+      "lat": -7.75828957,
+      "lng": 110.39583667,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/CondongcaturUtara.stream.m3u8"
+    },
+    {
+      "name": "CondongcaturTimur",
+      "alias_name": "Simpang Condongcatur (arah timur)",
+      "lat": -7.75851547,
+      "lng": 110.39582594,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/CondongcaturTimur.stream.m3u8"
+    },
+    {
+      "name": "RadenRonggo",
+      "alias_name": "Simpang Raden Ronggo",
+      "lat": -7.76784449,
+      "lng": 110.47068306,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/RadenRonggo.stream.m3u8"
+    },
+    {
+      "name": "MMUGM",
+      "alias_name": "MM UGM",
+      "lat": -7.76596256,
+      "lng": 110.37847459,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/MMUGM.stream.m3u8"
+    },
+    {
+      "name": "Kentungan",
+      "alias_name": "Simpang Kentungan",
+      "lat": -7.75505079,
+      "lng": 110.38329541,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Kentungan.stream.m3u8"
+    },
+    {
+      "name": "Simpang Pelemgurih",
+      "alias_name": "Simpang Pelemgurih",
+      "lat": -7.7998482,
+      "lng": 110.32972366,
+      "group_name": "Dinas Perhubungan DIY",
+      "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pelemgurih.stream.m3u8"
+    }
+  ]
