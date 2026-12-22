@@ -2270,5 +2270,45 @@
       "lng": 110.32972366,
       "group_name": "Dinas Perhubungan DIY",
       "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Pelemgurih.stream.m3u8"
+    },
+    {
+    "name": "Depan Damkar Godean",
+    "name_alias": "Depan Damkar Godean",
+    "lat": -7.76989818,
+    "lng": 110.30038553,
+    "group_name": "Dinas Kominfo Sleman",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/DepanDamkarGodean.stream.m3u8"
+    },
+    {
+    "name": "TPR Kaliurang",
+    "name_alias": null,
+    "lat": -7.61181254,
+    "lng": 110.42662968,
+    "group_name": "Dinas Kominfo Sleman",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/TPRKaliurang.stream.m3u8"
+    },
+    {
+    "name": "Pertigaan Prambanan arah Klaten (utara)",
+    "name_alias": null,
+    "lat": -7.7554072,
+    "lng": 110.48933202,
+    "group_name": "Dinas Kominfo Sleman",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPrambananKlaten1.stream.m3u8"
+    },
+    {
+    "name": "Pertigaan Prambanan arah Klaten (selatan)",
+    "name_alias": null,
+    "lat": -7.75556998,
+    "lng": 110.48936153,
+    "group_name": "Dinas Kominfo Sleman",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/PertigaanPrambananKlaten2.stream.m3u8"
+    },
+    {
+    "name": "Simpang Jembatan Baru UGM",
+    "name_alias": null,
+    "lat": -7.76213538,
+    "lng": 110.3695059,
+    "group_name": "Dinas Kominfo Sleman",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-kominfosleman/streams/SimpangJembatanUGM.stream.m3u8"
     }
-  ]
+]
