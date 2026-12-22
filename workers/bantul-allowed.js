@@ -66,7 +66,7 @@ function toJs(cameras) {
 
 async function getCameras() {
   const res = await fetch(SOURCE, {
-    headers: { "User-Agent": "Mozilla/5.0 (compatible; CCTVWorker/1.0)" },
+    headers: { "User-Agent": "Mozilla/5.0 (compatible; cctv.zone.id/1.0)" },
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
   if (!res.ok) {

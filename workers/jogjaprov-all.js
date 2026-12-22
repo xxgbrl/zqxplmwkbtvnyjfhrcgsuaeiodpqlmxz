@@ -27,7 +27,7 @@ async function fetchAllPins() {
       method: "GET",
       headers: {
         "Accept": "*/*",
-        "User-Agent": "Mozilla/5.0",
+        "User-Agent": "Mozilla/5.0 (compatible; cctv.zone.id/1.0)",
       },
       redirect: "follow",
       signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),

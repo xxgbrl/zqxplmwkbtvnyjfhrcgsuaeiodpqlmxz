@@ -21,7 +21,7 @@ const encodeLink = (s) => encodeURI(s).replace(/%25([0-9A-Fa-f]{2})/g, "%$1");
 async function getCameras() {
   const res = await fetch(API_URL, {
     headers: {
-      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+      "User-Agent": "Mozilla/5.0 (compatible; cctv.zone.id/1.0)",
       "Referer": REFERER,
       "X-Requested-With": "XMLHttpRequest",
     },

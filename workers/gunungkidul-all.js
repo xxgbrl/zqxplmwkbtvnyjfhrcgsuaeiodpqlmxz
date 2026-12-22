@@ -44,7 +44,7 @@ async function fetchAllCameras(timeoutMs) {
       method: "GET",
       headers: {
         "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0",
+        "User-Agent": "Mozilla/5.0 (compatible; cctv.zone.id/1.0)",
       },
       redirect: "follow",
       signal: AbortSignal.timeout(timeoutMs),
@@ -177,7 +177,7 @@ async function handle(request, env, ctx, cors) {
   }
 
   if (!hasKV(env)) {
-    console.warn("Binding CCTV_GUNUNGKIDUL tidak ditemukan: data tidak bisa disimpan di KV");
+    console.warn("File not found");
   }
 
   const stored = await readStored(env);
@@ -189,7 +189,7 @@ async function handle(request, env, ctx, cors) {
   }
 
   if (pushOnly(env)) {
-    console.error("KV kosong: belum diisi oleh push-kv.mjs");
+    console.error("File not found");
     return Response.json(
       { error: "Data unavailable" },
       { status: 503, headers: cors }
@@ -212,7 +212,7 @@ async function handle(request, env, ctx, cors) {
 const scheduled = (event, env, ctx) => {
   if (pushOnly(env)) return;
   if (!hasKV(env)) {
-    console.error("Binding CCTV_GUNUNGKIDUL tidak ditemukan: cron tidak punya tempat menyimpan data");
+    console.error("File not found");
   }
   ctx.waitUntil(
     refreshWithRetry(env).catch((error) =>
