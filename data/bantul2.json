@@ -638,5 +638,61 @@
       "lng": 110.4093495,
       "group_name": "Dinas Perhubungan DIY",
       "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/atcs/streams/Ketandan2.stream.m3u8"
-    }
-  ]
+    },
+  {
+    "name": "Simpang Palbapang (view selatan)",
+    "name_alias": "Simpang Palbapang (view selatan)",
+    "lat": -7.90544777,
+    "lng": 110.32090768,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPalbapangSelatan.stream.m3u8"
+  },
+  {
+    "name": "Simpang Palbapang (view utara)",
+    "name_alias": "Simpang Palbapang (view utara)",
+    "lat": -7.9052618,
+    "lng": 110.32100961,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPalbapangUtara.stream.m3u8"
+  },
+  {
+    "name": "Simpang Palbapang (view barat)",
+    "name_alias": "Simpang Palbapang (view barat)",
+    "lat": -7.90535213,
+    "lng": 110.32095328,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPalbapangBarat.stream.m3u8"
+  },
+  {
+    "name": "Simpang Palbapang (view timur)",
+    "name_alias": "Simpang Palbapang (view timur)",
+    "lat": -7.90524586,
+    "lng": 110.32118395,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangPalbapangTimur.stream.m3u8"
+  },
+  {
+    "name": "Simpang Bejen (view barat)",
+    "name_alias": "Simpang Bejen (view barat)",
+    "lat": -7.89258374,
+    "lng": 110.33458963,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangBejenBarat.stream.m3u8"
+  },
+  {
+    "name": "Simpang Bejen (view utara)",
+    "name_alias": "Simpang Bejen (view utara)",
+    "lat": -7.89249075,
+    "lng": 110.33462182,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangBejenUtara.stream.m3u8"
+  },
+  {
+    "name": "Simpang Bejen (view timur selatan)",
+    "name_alias": "Simpang Bejen (view timur selatan)",
+    "lat": -7.89273252,
+    "lng": 110.33488199,
+    "group_name": "Dinas Kominfo Bantul",
+    "stream_url": "https://cctv.jogjaprov.go.id/cctv-proxy/cctv-bantul/streams/SimpangBejenTimurSelatan.stream.m3u8"
+  }
+]

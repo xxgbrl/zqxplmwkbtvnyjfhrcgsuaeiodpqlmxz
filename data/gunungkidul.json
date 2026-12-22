@@ -209,6 +209,12 @@
     "lng": 110.602816,
     "url": "https://stream.gunungkidulkab.go.id:8888/5b13c6d9-1295-4e5d-927a-ef546e433339/index.m3u8"
   },
+    {
+    "name": "TPR Wisata Pantai (JJLS) 1",
+    "lat": -8.123853,
+    "lng": 110.551351,
+    "url": "https://stream.gunungkidulkab.go.id:8888/99b61615-0e73-4b44-b7d9-775301c11b94/index.m3u8"
+  },
   {
     "name": "Bundaran Siyono - 3",
     "lat": -7.950546,
@@ -412,6 +418,12 @@
     "lat": -7.914401,
     "lng": 110.555922,
     "url": "https://stream.gunungkidulkab.go.id:8888/44fc679b-735d-44bc-a1f7-7db53ca30fac/index.m3u8"
+  },
+  {
+    "name": "TPR Wisata Pantai (JJLS) 3",
+    "lat": -8.123853,
+    "lng": 110.551351,
+    "url": "https://stream.gunungkidulkab.go.id:8888/cb67a758-08c4-43b8-b5cc-23bc4b83829a/index.m3u8"
   },
   {
     "name": "JL Baran Km.78, Kapanewon Rongkop - 2",
@@ -754,6 +766,12 @@
     "lat": null,
     "lng": null,
     "url": "https://stream.gunungkidulkab.go.id:8888/grid/81ae2a59-4bc2-4232-bc91-602d839cfdda/index.m3u8"
+  },
+  {
+    "name": "TPR Wisata Pantai (JJLS) 2",
+    "lat": -8.123853,
+    "lng": 110.551351,
+    "url": "https://stream.gunungkidulkab.go.id:8888/8b9c0b32-e623-4bc4-bb00-5b205c77904a/index.m3u8"
   },
   {
     "name": "Pantai Sadeng",
