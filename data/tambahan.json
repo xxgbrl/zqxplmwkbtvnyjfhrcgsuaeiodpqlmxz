@@ -66,192 +66,192 @@
   {
     "name": "PA Wonosari Ruang PTSP",
     "alias_name": "Pengadilan Agama Wonosari - Ruang PTSP",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/044665500209913962502998.m3u8"
   },
   {
     "name": "PA Wonosari Halaman Depan",
     "alias_name": "Pengadilan Agama Wonosari - Halaman Depan",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/460648883954205081329431.m3u8"
   },
   {
     "name": "PA Wonosari Resepsionis",
     "alias_name": "Pengadilan Agama Wonosari - Resepsionis",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/529232209453546016168987.m3u8"
   },
   {
     "name": "PA Wonosari Ruang Tamu Terbuka",
     "alias_name": "Pengadilan Agama Wonosari - Ruang Tamu Terbuka",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/509308294467278087202026.m3u8"
   },
   {
     "name": "PA Wonosari Ruang Tunggu Sidang",
     "alias_name": "Pengadilan Agama Wonosari - Ruang Tunggu Sidang",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/871816678438441137813869.m3u8"
   },
   {
     "name": "PA Wonosari Tempat Parkir Pengunjung",
     "alias_name": "Pengadilan Agama Wonosari - Tempat Parkir Pengunjung",
-    "lat": null,
-    "lng": null,
+    "lat": -7.9758288,
+    "lng": 110.5965385,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/640522438118541905914232.m3u8"
   },
   {
     "name": "PA Wates Ruang PTSP",
-    "alias_name": "Pengadilan Agama Wonosari - Ruang PTSP",
-    "lat": null,
-    "lng": null,
+    "alias_name": "Pengadilan Agama Wates - Ruang PTSP",
+    "lat": -7.8736835,
+    "lng": 110.1366708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/677834239344868907800067.m3u8"
   },
   {
     "name": "PA Wates Ruang Tunggu Sidang",
-    "alias_name": "Pengadilan Agama Wonosari - Ruang Tunggu Sidang",
-    "lat": null,
-    "lng": null,
+    "alias_name": "Pengadilan Agama Wates - Ruang Tunggu Sidang",
+    "lat": -7.8736835,
+    "lng": 110.1366708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/672482117908514011161169.m3u8"
   },
   {
     "name": "PA Wates Mushola",
-    "alias_name": "Pengadilan Agama Wonosari - Mushola",
-    "lat": null,
-    "lng": null,
+    "alias_name": "Pengadilan Agama Wates - Mushola",
+    "lat": -7.8736835,
+    "lng": 110.1366708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/283422618194776876824932.m3u8"
   },
   {
     "name": "PA Bantul Ruang PTSP 1",
     "alias_name": "Pengadilan Agama Bantul - Ruang PTSP 1",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/998664477570184296488406.m3u8"
   },
   {
     "name": "PA Bantul Ruang PTSP 2",
     "alias_name": "Pengadilan Agama Bantul - Ruang PTSP 2",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/990138441515354069557145.m3u8"
   },
   {
     "name": "PA Bantul Ruang Tunggu Sidang",
     "alias_name": "Pengadilan Agama Bantul - Ruang Tunggu Sidang",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/677342366397964433680070.m3u8"
   },
   {
     "name": "PA Bantul Kantin",
     "alias_name": "Pengadilan Agama Bantul - Kantin",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/000668556966325717391973.m3u8"
   },
   {
     "name": "PA Bantul Halaman Parkir",
     "alias_name": "Pengadilan Agama Bantul - Halaman Parkir",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/319599167416419862345656.m3u8"
   },
   {
     "name": "PA Bantul Mushola",
     "alias_name": "Pengadilan Agama Bantul - Mushola",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8914545,
+    "lng": 110.3293708,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/566443611385380043774088.m3u8"
   },
   {
     "name": "PA Sleman Kamera 1",
     "alias_name": "Pengadilan Agama Sleman - Kamera 1",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/280672653965814774708680.m3u8"
   },
   {
     "name": "PA Sleman Kamera 2",
     "alias_name": "Pengadilan Agama Sleman - Kamera 2",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/764655385251145361069060.m3u8"
   },
   {
     "name": "PA Sleman Kamera 3",
     "alias_name": "Pengadilan Agama Sleman - Kamera 3",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/599225586303882687783769.m3u8"
   },
   {
     "name": "PA Sleman Kamera 4",
     "alias_name": "Pengadilan Agama Sleman - Kamera 4",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/299837748922853864997062.m3u8"
   },
   {
     "name": "PA Sleman Kamera 5",
     "alias_name": "Pengadilan Agama Sleman - Kamera 5",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/835855738761432397201257.m3u8"
   },
   {
     "name": "PA Sleman Kamera 6",
     "alias_name": "Pengadilan Agama Sleman - Kamera 6",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7150533,
+    "lng": 110.3553151,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/398963091049883653723778.m3u8"
   },
   {
     "name": "PA Yogyakarta Ruang PTSP",
     "alias_name": "Pengadilan Agama Yogyakarta - Ruang PTSP",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7955327,
+    "lng": 110.392455,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/982914771989649150947046.m3u8"
   },
   {
     "name": "PA Yogyakarta Ruang Tunggu Sidang",
     "alias_name": "Pengadilan Agama Yogyakarta - Ruang Tunggu Sidang",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7955327,
+    "lng": 110.392455,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/373730441182204661415165.m3u8"
   },
   {
     "name": "PA Yogyakarta Halaman Parkir",
     "alias_name": "Pengadilan Agama Yogyakarta - Halaman Parkir",
-    "lat": null,
-    "lng": null,
+    "lat": -7.7955327,
+    "lng": 110.392455,
     "group_name": "Pengadilan Agama",
     "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/055140472079321157905693.m3u8"
   }
