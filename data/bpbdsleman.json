@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Kali Tengah Lor (Arah Merapi)",
+    "alias_name": "Kali Tengah Lor Arah Merapi",
+    "lat": -7.585377,
+    "lng": 110.4577265,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/3e3fbf71284736371dfd5b8b68e25557.m3u8"
+  },
+  {
+    "name": "Bukit Turgo (Arah Makam)",
+    "alias_name": "Kali Tengah Lor Arah Merapi",
+    "lat": -7.583784,
+    "lng": 110.4243372,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/4c3b32b891b983291990daa23aa06801.m3u8"
+  },
+  {
+    "name": "Perempatan Petung",
+    "alias_name": "Perempatan Petung",
+    "lat": -7.6260319,
+    "lng": 110.4549867,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/616163ecd07884f21ad86099019116ab.m3u8"
+  },
+  {
+    "name": "Tugu Udang Kaliurang",
+    "alias_name": "Tugu Udang Kaliurang",
+    "lat": -7.603195,
+    "lng": 110.4270183,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/b839c8630366cec406ae1db4b2bfb97e.m3u8"
+  },
+  {
+    "name": "Bunker Kaliurang (Arah Merapi)",
+    "alias_name": "Bunker Kaliurang Arah Merapi",
+    "lat": -7.5925554,
+    "lng": 110.425084,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/866d10cc389f7dc8d94f1a8d77424a73.m3u8"
+  },
+  {
+    "name": "Perempatan Ngepring",
+    "alias_name": "Perempatan Ngepring",
+    "lat": -7.6144661,
+    "lng": 110.4081657,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/866d10cc389f7dc8d94f1a8d77424a73.m3u8"
+  },
+  {
+    "name": "Dusun Srunen (Arah Merapi)",
+    "alias_name": "Dusun Srunen Arah Merapi",
+    "lat": -7.6026485,
+    "lng": 110.460916,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/e18fc1e1975c6f69e16190b342f32892.m3u8"
+  },
+  {
+    "name": "Kali Kuning (Arah Merapi)",
+    "alias_name": "Kali Kuning Arah Merapi",
+    "lat": -7.6238733,
+    "lng": 110.4280913,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/68cb152a6754c33fef6fee41c73f8c59.m3u8"
+  },
+  {
+    "name": "Kali Kuning (Arah Sungai)",
+    "alias_name": "Kali Kuning Arah Sungai",
+    "lat": -7.6238733,
+    "lng": 110.4280926,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/78b886ba7b955e51b37cb5b0b7cca62b.m3u8"
+  },
+  {
+    "name": "Ngandong (Arah Jalan)",
+    "alias_name": "Ngandong Arah Jalan",
+    "lat": -7.5956221,
+    "lng": 110.4099634,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/e0bb6f818ddb45881008efc403de2d90.m3u8"
+  },
+  {
+    "name": "Watu Gede Bronggang Arah Merapi",
+    "alias_name": "Watu Gede Bronggang (Arah Merapi)",
+    "lat": -7.6639578,
+    "lng": 110.4637961,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/02ddcabec2f3c6ac68229d86d54556c1.m3u8"
+  },
+  {
+    "name": "Barak Purwobinangun",
+    "alias_name": "Barak Purwobinangun",
+    "lat": -7.6494545,
+    "lng": 110.3940322,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/d213b05c8a825575cd104918d6d06385.m3u8"
+  }
+]
