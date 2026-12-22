@@ -4,7 +4,7 @@
     "alias_name": "Yogyakarta - Purworejo (Arah Purworejo)",
     "lat": -7.876442,
     "lng": 110.042737,
-    "group_name": "Kementerian Perhubungan Republik Indonesia",
+    "group_name": "Kementerian Perhubungan",
     "stream_url": "https://mitradarat-vidstream.kemenhub.go.id/stream/012DARIARAHPURWOREJO/index.m3u8"
   },
   {
@@ -12,7 +12,7 @@
     "alias_name": "Yogyakarta - Purworejo (Arah Yogyakarta)",
     "lat": -7.876442,
     "lng": 110.042737,
-    "group_name": "Kementerian Perhubungan Republik Indonesia",
+    "group_name": "Kementerian Perhubungan",
     "stream_url": "https://mitradarat-vidstream.kemenhub.go.id/stream/012DARIARAHYOGYAKARTA/index.m3u8"
   },
   {
