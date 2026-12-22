@@ -1,0 +1,354 @@
+[
+  {
+    "name": "Ruas Wates A",
+    "alias_name": "Yogyakarta - Purworejo (Arah Purworejo)",
+    "lat": -7.876442,
+    "lng": 110.042737,
+    "group_name": "Kementerian Perhubungan Republik Indonesia",
+    "stream_url": "https://mitradarat-vidstream.kemenhub.go.id/stream/012DARIARAHPURWOREJO/index.m3u8"
+  },
+  {
+    "name": "Ruas Wates B",
+    "alias_name": "Yogyakarta - Purworejo (Arah Yogyakarta)",
+    "lat": -7.876442,
+    "lng": 110.042737,
+    "group_name": "Kementerian Perhubungan Republik Indonesia",
+    "stream_url": "https://mitradarat-vidstream.kemenhub.go.id/stream/012DARIARAHYOGYAKARTA/index.m3u8"
+  },
+  {
+    "name": "PN Yogyakarta PTSP",
+    "alias_name": "Pengadilan Negeri Yogyakarta - Ruang PTSP",
+    "lat": -7.7990538,
+    "lng": 110.383614,
+    "group_name": "Pengadilan Negeri",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/pnyyk_ptsp/live.flv"
+  },
+  {
+    "name": "PN Yogyakarta Ruang Tunggu Sidang",
+    "alias_name": "Pengadilan Negeri Yogyakarta - Ruang Tunggu Sidang",
+    "lat": -7.799124,
+    "lng": 110.383591,
+    "group_name": "Pengadilan Negeri",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/pnyyk_tunggu_sidang/live.flv"
+  },
+  {
+    "name": "PT Yogyakarta Gerbang Timur",
+    "alias_name": "Pengadilan Tinggi Yogyakarta - Gerbang Timur",
+    "lat": -7.836393,
+    "lng": 110.371350,
+    "group_name": "Pengadilan Tinggi",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/securitytimur/live.flv"
+  },
+  {
+    "name": "PT Yogyakarta Gerbang Barat",
+    "alias_name": "Pengadilan Tinggi Yogyakarta - Gerbang Barat",
+    "lat": -7.836420,
+    "lng": 110.370949,
+    "group_name": "Pengadilan Tinggi",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/securitybarat/live.flv"
+  },
+  {
+    "name": "PT Yogyakarta Pintu Gerbang Timur",
+    "alias_name": "Pengadilan Negeri Yogyakarta - Pintu Gerbang Timur",
+    "lat": -7.836416,
+    "lng": 110.371200,
+    "group_name": "Pengadilan Tinggi",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/gerbangtimur/live.flv"
+  },
+  {
+    "name": "PT Yogyakarta Pintu Gerbang Timur",
+    "alias_name": "Pengadilan Negeri Yogyakarta - Pintu Gerbang Barat",
+    "lat": -7.836416,
+    "lng": 110.371200,
+    "group_name": "Pengadilan Tinggi",
+    "stream_url": "https://cctv.pt-yogyakarta.go.id/zenostream/gerbangbarat/live.flv"
+  },
+  {
+    "name": "PA Wonosari Ruang PTSP",
+    "alias_name": "Pengadilan Agama Wonosari - Ruang PTSP",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/044665500209913962502998.m3u8"
+  },
+  {
+    "name": "PA Wonosari Halaman Depan",
+    "alias_name": "Pengadilan Agama Wonosari - Halaman Depan",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/460648883954205081329431.m3u8"
+  },
+  {
+    "name": "PA Wonosari Resepsionis",
+    "alias_name": "Pengadilan Agama Wonosari - Resepsionis",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/529232209453546016168987.m3u8"
+  },
+  {
+    "name": "PA Wonosari Ruang Tamu Terbuka",
+    "alias_name": "Pengadilan Agama Wonosari - Ruang Tamu Terbuka",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/509308294467278087202026.m3u8"
+  },
+  {
+    "name": "PA Wonosari Ruang Tunggu Sidang",
+    "alias_name": "Pengadilan Agama Wonosari - Ruang Tunggu Sidang",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/871816678438441137813869.m3u8"
+  },
+  {
+    "name": "PA Wonosari Tempat Parkir Pengunjung",
+    "alias_name": "Pengadilan Agama Wonosari - Tempat Parkir Pengunjung",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawonosari.cctvbadilag.my.id/401231PAWONOSARI/streams/640522438118541905914232.m3u8"
+  },
+  {
+    "name": "PA Wates Ruang PTSP",
+    "alias_name": "Pengadilan Agama Wonosari - Ruang PTSP",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/677834239344868907800067.m3u8"
+  },
+  {
+    "name": "PA Wates Ruang Tunggu Sidang",
+    "alias_name": "Pengadilan Agama Wonosari - Ruang Tunggu Sidang",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/672482117908514011161169.m3u8"
+  },
+  {
+    "name": "PA Wates Mushola",
+    "alias_name": "Pengadilan Agama Wonosari - Mushola",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pawates.cctvbadilag2.my.id/401219PAWATES/streams/283422618194776876824932.m3u8"
+  },
+  {
+    "name": "PA Bantul Ruang PTSP 1",
+    "alias_name": "Pengadilan Agama Bantul - Ruang PTSP 1",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/998664477570184296488406.m3u8"
+  },
+  {
+    "name": "PA Bantul Ruang PTSP 2",
+    "alias_name": "Pengadilan Agama Bantul - Ruang PTSP 2",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/990138441515354069557145.m3u8"
+  },
+  {
+    "name": "PA Bantul Ruang Tunggu Sidang",
+    "alias_name": "Pengadilan Agama Bantul - Ruang Tunggu Sidang",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/677342366397964433680070.m3u8"
+  },
+  {
+    "name": "PA Bantul Kantin",
+    "alias_name": "Pengadilan Agama Bantul - Kantin",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/000668556966325717391973.m3u8"
+  },
+  {
+    "name": "PA Bantul Halaman Parkir",
+    "alias_name": "Pengadilan Agama Bantul - Halaman Parkir",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/319599167416419862345656.m3u8"
+  },
+  {
+    "name": "PA Bantul Mushola",
+    "alias_name": "Pengadilan Agama Bantul - Mushola",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pabantul.cctvbadilag2.my.id/401225PABANTUL/streams/566443611385380043774088.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 1",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 1",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/280672653965814774708680.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 2",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 2",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/764655385251145361069060.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 3",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 3",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/599225586303882687783769.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 4",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 4",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/299837748922853864997062.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 5",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 5",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/835855738761432397201257.m3u8"
+  },
+  {
+    "name": "PA Sleman Kamera 6",
+    "alias_name": "Pengadilan Agama Sleman - Kamera 6",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://pasleman.cctvbadilag.my.id/401200PASLEMAN/streams/398963091049883653723778.m3u8"
+  },
+  {
+    "name": "PA Yogyakarta Ruang PTSP",
+    "alias_name": "Pengadilan Agama Yogyakarta - Ruang PTSP",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/982914771989649150947046.m3u8"
+  },
+  {
+    "name": "PA Yogyakarta Ruang Tunggu Sidang",
+    "alias_name": "Pengadilan Agama Yogyakarta - Ruang Tunggu Sidang",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/373730441182204661415165.m3u8"
+  },
+  {
+    "name": "PA Yogyakarta Halaman Parkir",
+    "alias_name": "Pengadilan Agama Yogyakarta - Halaman Parkir",
+    "lat": null,
+    "lng": null,
+    "group_name": "Pengadilan Agama",
+    "stream_url": "https://payogyakarta.cctvbadilag2.my.id/401199PAYOGYAKARTA/streams/055140472079321157905693.m3u8"
+  },
+  {
+    "name": "Kali Tengah Lor (Arah Merapi)",
+    "alias_name": "Kali Tengah Lor Arah Merapi",
+    "lat": -7.585377,
+    "lng": 110.4577265,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/3e3fbf71284736371dfd5b8b68e25557.m3u8"
+  },
+  {
+    "name": "Bukit Turgo (Arah Makam)",
+    "alias_name": "Kali Tengah Lor Arah Merapi",
+    "lat": -7.583784,
+    "lng": 110.4243372,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/4c3b32b891b983291990daa23aa06801.m3u8"
+  },
+  {
+    "name": "Perempatan Petung",
+    "alias_name": "Perempatan Petung",
+    "lat": -7.6260319,
+    "lng": 110.4549867,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/616163ecd07884f21ad86099019116ab.m3u8"
+  },
+  {
+    "name": "Tugu Udang Kaliurang",
+    "alias_name": "Tugu Udang Kaliurang",
+    "lat": -7.603195,
+    "lng": 110.4270183,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/b839c8630366cec406ae1db4b2bfb97e.m3u8"
+  },
+  {
+    "name": "Bunker Kaliurang (Arah Merapi)",
+    "alias_name": "Bunker Kaliurang Arah Merapi",
+    "lat": -7.5925554,
+    "lng": 110.425084,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/866d10cc389f7dc8d94f1a8d77424a73.m3u8"
+  },
+  {
+    "name": "Perempatan Ngepring",
+    "alias_name": "Perempatan Ngepring",
+    "lat": -7.6144661,
+    "lng": 110.4081657,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/866d10cc389f7dc8d94f1a8d77424a73.m3u8"
+  },
+  {
+    "name": "Dusun Srunen (Arah Merapi)",
+    "alias_name": "Dusun Srunen Arah Merapi",
+    "lat": -7.6026485,
+    "lng": 110.460916,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/e18fc1e1975c6f69e16190b342f32892.m3u8"
+  },
+  {
+    "name": "Kali Kuning (Arah Merapi)",
+    "alias_name": "Kali Kuning Arah Merapi",
+    "lat": -7.6238733,
+    "lng": 110.4280913,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/68cb152a6754c33fef6fee41c73f8c59.m3u8"
+  },
+  {
+    "name": "Kali Kuning (Arah Sungai)",
+    "alias_name": "Kali Kuning Arah Sungai",
+    "lat": -7.6238733,
+    "lng": 110.4280926,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/78b886ba7b955e51b37cb5b0b7cca62b.m3u8"
+  },
+  {
+    "name": "Ngandong (Arah Jalan)",
+    "alias_name": "Ngandong Arah Jalan",
+    "lat": -7.5956221,
+    "lng": 110.4099634,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/e0bb6f818ddb45881008efc403de2d90.m3u8"
+  },
+  {
+    "name": "Watu Gede Bronggang Arah Merapi",
+    "alias_name": "Watu Gede Bronggang (Arah Merapi)",
+    "lat": -7.6639578,
+    "lng": 110.4637961,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/02ddcabec2f3c6ac68229d86d54556c1.m3u8"
+  },
+  {
+    "name": "Barak Purwobinangun",
+    "alias_name": "Barak Purwobinangun",
+    "lat": -7.6494545,
+    "lng": 110.3940322,
+    "group_name": "BPBD Kabupaten Sleman",
+    "stream_url": "https://simantab.slemankab.go.id/cctv/siaran/d213b05c8a825575cd104918d6d06385.m3u8"
+  }
+]

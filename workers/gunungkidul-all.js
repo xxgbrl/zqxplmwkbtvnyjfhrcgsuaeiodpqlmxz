@@ -94,7 +94,23 @@ function transform(items) {
     );
 }
 
+function formatWib(ms) {
+  const text = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "Asia/Jakarta",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false,
+  }).format(ms);
+  return `${text} WIB`;
+}
+
 const hasKV = (env) => Boolean(env && env.CCTV_GUNUNGKIDUL);
+
+const pushOnly = (env) => Boolean(env && env.PUSH_ONLY === "1");
 
 async function readStored(env) {
   if (!hasKV(env)) return null;
@@ -113,9 +129,10 @@ async function refresh(env, timeoutMs) {
     throw new Error("Upstream returned no usable cameras");
   }
   if (hasKV(env)) {
+    const updatedAt = Date.now();
     await env.CCTV_GUNUNGKIDUL.put(
       KV_KEY,
-      JSON.stringify({ updatedAt: Date.now(), cameras }),
+      JSON.stringify({ updatedAt, updatedAtText: formatWib(updatedAt), cameras }),
       { expirationTtl: KV_EXPIRE_SECONDS }
     );
   }
@@ -129,6 +146,20 @@ async function refreshWithRetry(env) {
     console.error("Refresh failed, retrying:", error?.name, error?.message);
     return await refresh(env, BACKGROUND_TIMEOUT_MS);
   }
+}
+
+const REFRESH_COOLDOWN_MS = 60 * 1000;
+let lastRefreshAttempt = 0;
+
+function refreshInBackground(env, ctx) {
+  const now = Date.now();
+  if (now - lastRefreshAttempt < REFRESH_COOLDOWN_MS) return;
+  lastRefreshAttempt = now;
+  ctx.waitUntil(
+    refreshWithRetry(env).catch((error) =>
+      console.error("Background refresh failed:", error?.name, error?.message)
+    )
+  );
 }
 
 function json(cameras, cors) {
@@ -145,16 +176,24 @@ async function handle(request, env, ctx, cors) {
     return Response.json({ error: "Not found" }, { status: 404, headers: cors });
   }
 
+  if (!hasKV(env)) {
+    console.warn("Binding CCTV_GUNUNGKIDUL tidak ditemukan: data tidak bisa disimpan di KV");
+  }
+
   const stored = await readStored(env);
   if (stored) {
-    if (Date.now() - stored.updatedAt > FRESH_MS) {
-      ctx.waitUntil(
-        refreshWithRetry(env).catch((error) =>
-          console.error("Background refresh failed:", error?.name, error?.message)
-        )
-      );
+    if (!pushOnly(env) && Date.now() - stored.updatedAt > FRESH_MS) {
+      refreshInBackground(env, ctx);
     }
     return json(stored.cameras, cors);
+  }
+
+  if (pushOnly(env)) {
+    console.error("KV kosong: belum diisi oleh push-kv.mjs");
+    return Response.json(
+      { error: "Data unavailable" },
+      { status: 503, headers: cors }
+    );
   }
 
   try {
@@ -162,6 +201,7 @@ async function handle(request, env, ctx, cors) {
     return json(cameras, cors);
   } catch (error) {
     console.error("Upstream fetch failed:", error?.name, error?.message);
+    refreshInBackground(env, ctx);
     return Response.json(
       { error: "Upstream unavailable" },
       { status: 502, headers: cors }
@@ -170,6 +210,10 @@ async function handle(request, env, ctx, cors) {
 }
 
 const scheduled = (event, env, ctx) => {
+  if (pushOnly(env)) return;
+  if (!hasKV(env)) {
+    console.error("Binding CCTV_GUNUNGKIDUL tidak ditemukan: cron tidak punya tempat menyimpan data");
+  }
   ctx.waitUntil(
     refreshWithRetry(env).catch((error) =>
       console.error("Scheduled refresh failed:", error?.name, error?.message)
