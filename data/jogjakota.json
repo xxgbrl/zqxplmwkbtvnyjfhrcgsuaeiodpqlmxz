@@ -445,14 +445,14 @@
   },
   {
     "name": "Utara Balaikota V Gerbang Masuk",
-    "lat": null,
-    "lng": null,
+    "lat": -7.799179,
+    "lng": 110.3902143,
     "link": "https://cctvjss.jogjakota.go.id/balaikota/Balaikota_Utara_Balkot_V_Gerbang_Masuk.stream/playlist.m3u8"
   },
   {
     "name": "Utara Balaikota V Timur",
-    "lat": null,
-    "lng": null,
+    "lat": -7.799308,
+    "lng": 110.3906503,
     "link": "https://cctvjss.jogjakota.go.id/balaikota/Balaikota_Utara_Balkot_V_Timur.stream/playlist.m3u8"
   },
   {
@@ -769,14 +769,14 @@
   },
   {
     "name": "KemNG-Wahid Hasyim V Selatan",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8059905,
+    "lng": 110.3560011,
     "link": "https://cctvjss.jogjakota.go.id/kecamatan/KemNG-Wahid_Hasyim_V_Selatan.stream/playlist.m3u8"
   },
   {
     "name": "KemNG-Wahid Hasyim V Utara",
-    "lat": null,
-    "lng": null,
+    "lat": -7.8059905,
+    "lng": 110.3560011,
     "link": "https://cctvjss.jogjakota.go.id/kecamatan/KemNG-Wahid_Hasyim_V_Utara.stream/playlist.m3u8"
   },
   {
