@@ -774,6 +774,18 @@
     "url": "https://stream.gunungkidulkab.go.id:8888/8b9c0b32-e623-4bc4-bb00-5b205c77904a/index.m3u8"
   },
   {
+    "name": "Embung Nglanggeran",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/4832affa-90b5-4e72-b128-4ee13360ca46/index.m3u8"
+  },
+  {
+    "name": "Mercusuar Pantai Baron",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/086a8ca4-8ac5-4cbc-b8b0-f388ace531f2/index.m3u8"
+  },
+  {
     "name": "Pantai Sadeng",
     "lat": -8.189158,
     "lng": 110.79924,
