@@ -384,10 +384,16 @@
     "url": "https://stream.gunungkidulkab.go.id:8888/bf8bcf05-6d72-4109-b965-148422128c93/index.m3u8"
   },
   {
-    "name": "Pantai Krakal, Tanjungsari",
+    "name": "Pantai Krakal 1",
     "lat": -8.144937,
     "lng": 110.599736,
-    "url": "https://stream.gunungkidulkab.go.id:8888/0c5c5b2f-da35-49ca-ad54-037ad5339915/index.m3u8"
+    "url": "https://stream.gunungkidulkab.go.id:8888/5b02329c-55e7-42e8-b8e6-43dcfd3b586c/index.m3u8"
+  },
+  {
+    "name": "Pantai Krakal 2",
+    "lat": -8.144937,
+    "lng": 110.599736,
+    "url": "https://stream.gunungkidulkab.go.id:8888/686035ee-7fa2-4a9f-ac15-949daaadc0a5/index.m3u8"
   },
   {
     "name": "Simpang 4 Budegan Barat",
@@ -786,9 +792,87 @@
     "url": "https://stream.gunungkidulkab.go.id:8888/086a8ca4-8ac5-4cbc-b8b0-f388ace531f2/index.m3u8"
   },
   {
+    "name": "Jalan Wonosari - Semanu",
+    "lat": null,
+    "lng": null,
+    "url": "https://stream.gunungkidulkab.go.id:8888/grid/df41d584-41ad-4f1d-b0d2-497b5ab90186/index.m3u8"
+  },
+  {
+    "name": "Pantai Krokoh",
+    "lat": -8.20159,
+    "lng": 110.829487,
+    "url": "https://stream.gunungkidulkab.go.id:8888/4dae6d56-44a3-41f0-80d1-33070a06ebb5/index.m3u8"
+  },
+  {
+    "name": "Pantai Ngandong",
+    "lat": -8.14617,
+    "lng": 110.60608,
+    "url": "https://stream.gunungkidulkab.go.id:8888/01b602b8-8091-4b60-9a6b-c38400b9e260/index.m3u8"
+  },
+  {
+    "name": "Pantai Nglambor",
+    "lat": -8.18176,
+    "lng": 110.678907,
+    "url": "https://stream.gunungkidulkab.go.id:8888/96d162b0-30ae-4e56-8b1f-278cf7962bf2/index.m3u8"
+  },
+  {
+    "name": "Pantai Ngobaran",
+    "lat": -8.119082,
+    "lng": 110.504699,
+    "url": "https://stream.gunungkidulkab.go.id:8888/f935d741-06d6-460f-8ec2-4403a3150b28/index.m3u8"
+  },
+  {
+    "name": "Pantai Ngrenehan 1",
+    "lat": -8.12085,
+    "lng": 110.514367,
+    "url": "https://stream.gunungkidulkab.go.id:8888/ee5b00a8-6208-4d82-b36e-371e9209bdea/index.m3u8"
+  },
+  {
+    "name": "Pantai Ngrenehan 2",
+    "lat": -8.12085,
+    "lng": 110.514367,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c91c8661-550b-40c4-87a9-088ce42cb8b8/index.m3u8"
+  },
+  {
+    "name": "Pantai Nguyahan",
+    "lat": -8.11847,
+    "lng": 110.503277,
+    "url": "https://stream.gunungkidulkab.go.id:8888/7fbb6b3f-e3d7-40ac-8465-d399e566c7e8/index.m3u8"
+  },
+  {
+    "name": "Pantai Pulang Sawal",
+    "lat": -8.1502,
+    "lng": 110.612128,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d9d5ed26-95a7-4d1f-85eb-52f531a838fb/index.m3u8"
+  },
+  {
     "name": "Pantai Sadeng",
     "lat": -8.189158,
     "lng": 110.79924,
     "url": "https://stream.gunungkidulkab.go.id:8888/276170fd-033a-4068-a3f2-e4409510e79d/index.m3u8"
+  },
+  {
+    "name": "Pantai Siung",
+    "lat": -8.181468,
+    "lng": 110.683009,
+    "url": "https://stream.gunungkidulkab.go.id:8888/48504b58-0b08-4804-a526-8d0ddb5b27cb/index.m3u8"
+  },
+  {
+    "name": "Pantai Sundak",
+    "lat": -8.146623,
+    "lng": 110.60735,
+    "url": "https://stream.gunungkidulkab.go.id:8888/95148336-aca8-49a2-b1fe-51e191588669/index.m3u8"
+  },
+  {
+    "name": "Pantai Watu Kodok",
+    "lat": -8.136977,
+    "lng": 110.573481,
+    "url": "https://stream.gunungkidulkab.go.id:8888/c3cd1420-deba-4978-a313-70e46863e38b/index.m3u8"
+  },
+  {
+    "name": "Penghitungan Kendaraan Tugu Selamat Datang Patuk",
+    "lat": -7.848115,
+    "lng": 110.480008,
+    "url": "https://stream.gunungkidulkab.go.id:8888/d6aaf2cf-3dd8-4040-a72a-54b726be9c3d/index.m3u8"
   }
 ]
